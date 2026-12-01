@@ -1,6 +1,7 @@
 // Flexoki palette (https://stephango.com/flexoki)
 $flexoki-black: #100F0F;
 $flexoki-900: #282726;
+$flexoki-800: #403E3C;
 $flexoki-600: #6F6E69;
 $flexoki-500: #878580;
 $flexoki-200: #CECDC3;
@@ -16,6 +17,7 @@ $flexoki-magenta-900: #39172B;
 // Semantic roles (Flexoki dark theme mapping)
 $bg: $flexoki-black;          // page background
 $ui: $flexoki-900;            // borders, hover surfaces
+$ui-strong: $flexoki-800;     // button borders
 $tx: $flexoki-200;            // primary text
 $tx-muted: $flexoki-500;      // secondary text
 $tx-faint: $flexoki-600;      // de-emphasized controls
@@ -119,15 +121,31 @@ hr {
 .link-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.5rem;
+    gap: 0.75rem;
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.bracketed {
-    &::before { content: "[ "; }
-    &::after { content: " ]"; }
+// Outlined buttons (header links, hobby links, expand toggles)
+.button-outline {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.45em 0.9em;
+    border: 1px solid $ui-strong;
+    border-radius: 0.375rem;
+    background-color: transparent;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    line-height: 1;
+    text-transform: uppercase;
+    transition: $transition;
+
+    &:hover,
+    &:focus-visible {
+        border-color: currentColor;
+        background-color: $ui;
+    }
 }
 
 .link-button { @include hover-colour($accent); }
@@ -213,17 +231,16 @@ hr {
 
 // Hobby expand toggles
 .expand-button {
-    @include button-reset;
-    font-family: "JetBrains Mono", monospace;
-    font-size: 14px;
-    text-transform: uppercase;
     color: $tx-faint;
+    cursor: pointer;
+    font-size: 12px;
     @include hover-colour($accent);
 
     .when-open { display: none; }
 
     &[aria-expanded="true"] {
         color: $accent;
+        border-color: currentColor;
         .when-open { display: inline; }
         .when-closed { display: none; }
     }
@@ -259,11 +276,6 @@ hr {
 }
 
 @media (max-width: $mobile-breakpoint) {
-    .bracketed {
-        &::before,
-        &::after { content: none; }
-    }
-
     .entry-header {
         grid-template-columns: 1fr;
         grid-template-areas:
