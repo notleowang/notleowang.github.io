@@ -4,6 +4,20 @@ All notable changes to this website will be documented here.
 
 Not following any standard format. This is more for just keeping a personal record of the changes I made.
 
+## 12-01-2026
+### Added
+- Software Engineer role at Improving.
+- Meta description and social preview tags.
+
+### Changed
+- Removed "Open for work" and job-search wording; tightened About copy.
+- Merged duplicate desktop/mobile markup into a single responsive layout.
+- Project and hobby toggles are now keyboard-accessible buttons.
+- Trimmed font weights loaded from Google Fonts.
+
+### Fixed
+- Typos and broken `target="_blanks"` link attributes.
+
 ## 09-08-2025
 ### Added
 - Anime hobby.

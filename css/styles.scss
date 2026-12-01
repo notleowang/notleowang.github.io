@@ -2,7 +2,8 @@
 $bg-primary-colour: #111317;
 $bg-secondary-colour: #24272a;
 $text-primary-colour: #c9bebb;
-$text-secondary-colour: rgb(59, 63, 69);
+$text-muted-colour: rgb(59, 63, 69);
+$tag-bg-colour: #3d2d22;
 
 $brown-1: #8E5639;
 $brown-2: #AA633B;
@@ -15,6 +16,27 @@ $twitch-colour: #b13ab5;
 $instagram-colour: #da6e97;
 $anilist-colour: #6c88dc;
 
+$mobile-breakpoint: 485px;
+$transition: all 0.2s ease-in;
+
+@mixin hover-colour($colour) {
+    transition: $transition;
+
+    &:hover,
+    &:focus-visible {
+        color: $colour;
+    }
+}
+
+@mixin button-reset {
+    background: none;
+    border: 0;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    text-align: inherit;
+}
+
 body {
     font-family: "Fira Sans", sans-serif;
     font-size: 18px;
@@ -24,13 +46,20 @@ body {
     padding-bottom: 200px;
 }
 
-p, h1, h3 {
+p, h1, h2, h3 {
     margin: 0;
 }
 
 a {
     color: $text-primary-colour;
     text-decoration: none;
+    @include hover-colour($brown-3);
+}
+
+:focus-visible {
+    outline: 2px solid $brown-3;
+    outline-offset: 2px;
+    border-radius: 2px;
 }
 
 hr {
@@ -42,97 +71,196 @@ hr {
     padding: 0 44px;
 }
 
-.project-section {
-    hr {
-        margin: 0;
+.intro {
+    margin-top: 1.5rem;
+}
+
+// Headings styled to match the original paragraph look
+.section-title {
+    font-size: inherit;
+    font-weight: 500;
+    color: $brown-3;
+    padding-bottom: 1.5rem;
+}
+
+.entry-title {
+    font-size: inherit;
+    font-weight: 500;
+}
+
+.stack-title {
+    font-size: inherit;
+    font-weight: 400;
+    padding-bottom: 1.5rem;
+}
+
+.prose p + p {
+    margin-top: 1.25rem;
+}
+
+// Link rows (header links, hobby links)
+.link-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.bracketed {
+    &::before { content: "[ "; }
+    &::after { content: " ]"; }
+}
+
+.link-button { @include hover-colour($brown-3); }
+.youtube-button { @include hover-colour($youtube-colour); }
+.twitch-button { @include hover-colour($twitch-colour); }
+.instagram-button { @include hover-colour($instagram-colour); }
+.anilist-button { @include hover-colour($anilist-colour); }
+
+// Experience entries
+.entry {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+}
+
+.entry-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+        "title date"
+        "org   org";
+    align-items: center;
+}
+
+.entry-title { grid-area: title; }
+.entry-date { grid-area: date; }
+.entry-org { grid-area: org; justify-self: start; }
+
+// Tags
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+    margin: 0.25rem 0 0;
+    padding: 0;
+}
+
+.tag {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.75em;
+    line-height: 1;
+    padding: 0.35em 0.65em;
+    border-radius: 50rem;
+    color: $text-primary-colour;
+    background-color: $tag-bg-colour;
+    white-space: nowrap;
+}
+
+// Projects
+.project-section hr {
+    margin: 0;
+}
+
+.project-toggle {
+    @include button-reset;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: calc(100% + 36px);
+    margin: 0 -18px;
+    padding: 10px 18px;
+    border-radius: 0.5rem;
+    transition: $transition;
+
+    &:hover,
+    &:focus-visible,
+    &[aria-expanded="true"] {
+        background-color: $bg-secondary-colour;
     }
 }
 
-.project-container {
-    margin: 0 -18px;
-    padding: 10px 18px;
+.project-body {
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5rem;
+    padding: 0.5rem 0 1.5rem;
 }
 
-.project-container:hover {
-    background-color: $bg-secondary-colour;
-    transition: all 0.2s ease-in;
+.icon {
+    display: block;
 }
 
-.text-primary-colour {
-    color: $text-primary-colour;
+// Hobby expand toggles
+.expand-button {
+    @include button-reset;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: $text-muted-colour;
+    @include hover-colour($brown-3);
+
+    .when-open { display: none; }
+
+    &[aria-expanded="true"] {
+        color: $brown-3;
+        .when-open { display: inline; }
+        .when-closed { display: none; }
+    }
 }
 
-.text-secondary-colour {
-    color: $brown-3;
+.stack-list {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 1rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.text-highlight-colour {
-    color: $brown-4;
+.contact-email {
+    display: inline-block;
+    margin: 0;
+    overflow-wrap: anywhere;
 }
+
+// Utilities
+.text-primary-colour { color: $text-primary-colour; }
+.text-secondary-colour { color: $brown-3; }
+.text-highlight-colour { color: $brown-4; }
 
 .font-jetbrains-mono {
-    font-family: "JetBrains Mono", sans-serif;
+    font-family: "JetBrains Mono", monospace;
 }
 
 .fs-7 {
     font-size: 14px;
 }
 
-.badge {
-    color: $text-primary-colour;
-    background-color: #3d2d22;
-}
+@media (max-width: $mobile-breakpoint) {
+    .bracketed {
+        &::before,
+        &::after { content: none; }
+    }
 
-.link-button:hover {
-    color: $brown-3;
-    transition: all 0.2s ease-in;
-}
+    .entry-header {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "title"
+            "org"
+            "date";
+    }
 
-.youtube-button:hover {
-    color: $youtube-colour;
-    transition: all 0.2s ease-in;
-}
-
-.twitch-button:hover {
-    color: $twitch-colour;
-    transition: all 0.2s ease-in;
-}
-
-.instagram-button:hover {
-    color: $instagram-colour;
-    transition: all 0.2s ease-in;
-}
-
-.anilist-button:hover {
-    color: $anilist-colour;
-    transition: all 0.2s ease-in;
-}
-
-.expand-button {
-    color: $text-secondary-colour;
-}
-
-.expand-button:hover {
-    color: $brown-3;
-    transition: all 0.2s ease-in;
-}
-
-.mobile {
-    display: none;
-}
-
-.desktop {
-    display: none;
-}
-
-@media (max-width: 485px) {
-    .mobile {
-        display: initial;
+    .contact-email {
+        font-size: 1.2rem;
     }
 }
 
-@media (min-width: 486px) {
-    .desktop {
-        display: initial;
+@media (prefers-reduced-motion: reduce) {
+    *, .collapsing {
+        transition: none !important;
     }
 }
