@@ -1,20 +1,32 @@
-// Colours
-$bg-primary-colour: #111317;
-$bg-secondary-colour: #24272a;
-$text-primary-colour: #c9bebb;
-$text-muted-colour: rgb(59, 63, 69);
-$tag-bg-colour: #3d2d22;
+// Flexoki palette (https://stephango.com/flexoki)
+$flexoki-black: #100F0F;
+$flexoki-900: #282726;
+$flexoki-600: #6F6E69;
+$flexoki-500: #878580;
+$flexoki-200: #CECDC3;
 
-$brown-1: #8E5639;
-$brown-2: #AA633B;
-$brown-3: #CA733D;
-$brown-4: #D18B69;
-$brown-5: #D6A08B;
+$flexoki-red-400: #D14D41;
+$flexoki-blue-400: #4385BE;
+$flexoki-purple-400: #8B7EC8;
+$flexoki-magenta-200: #F4A4C2;
+$flexoki-magenta-300: #E47DA8;
+$flexoki-magenta-400: #CE5D97;
+$flexoki-magenta-900: #39172B;
 
-$youtube-colour: #d64c4c;
-$twitch-colour: #b13ab5;
-$instagram-colour: #da6e97;
-$anilist-colour: #6c88dc;
+// Semantic roles (Flexoki dark theme mapping)
+$bg: $flexoki-black;          // page background
+$ui: $flexoki-900;            // borders, hover surfaces
+$tx: $flexoki-200;            // primary text
+$tx-muted: $flexoki-500;      // secondary text
+$tx-faint: $flexoki-600;      // de-emphasized controls
+$accent: $flexoki-magenta-300;
+$accent-light: $flexoki-magenta-200;
+$tag-bg: $flexoki-magenta-900;
+
+$youtube-colour: $flexoki-red-400;
+$twitch-colour: $flexoki-purple-400;
+$instagram-colour: $flexoki-magenta-400;
+$anilist-colour: $flexoki-blue-400;
 
 $mobile-breakpoint: 485px;
 $transition: all 0.2s ease-in;
@@ -40,8 +52,8 @@ $transition: all 0.2s ease-in;
 body {
     font-family: "Fira Sans", sans-serif;
     font-size: 18px;
-    background-color: $bg-primary-colour;
-    color: $text-primary-colour;
+    background-color: $bg;
+    color: $tx;
     margin-top: 100px;
     padding-bottom: 200px;
 }
@@ -51,19 +63,24 @@ p, h1, h2, h3 {
 }
 
 a {
-    color: $text-primary-colour;
+    color: $tx;
     text-decoration: none;
-    @include hover-colour($brown-3);
+    @include hover-colour($accent);
 }
 
 :focus-visible {
-    outline: 2px solid $brown-3;
+    outline: 2px solid $accent;
     outline-offset: 2px;
     border-radius: 2px;
 }
 
+::selection {
+    background-color: $tag-bg;
+    color: $tx;
+}
+
 hr {
-    border: 1px solid $bg-secondary-colour;
+    border: 1px solid $ui;
 }
 
 .container {
@@ -79,7 +96,7 @@ hr {
 .section-title {
     font-size: inherit;
     font-weight: 500;
-    color: $brown-3;
+    color: $accent;
     padding-bottom: 1.5rem;
 }
 
@@ -113,7 +130,7 @@ hr {
     &::after { content: " ]"; }
 }
 
-.link-button { @include hover-colour($brown-3); }
+.link-button { @include hover-colour($accent); }
 .youtube-button { @include hover-colour($youtube-colour); }
 .twitch-button { @include hover-colour($twitch-colour); }
 .instagram-button { @include hover-colour($instagram-colour); }
@@ -155,8 +172,8 @@ hr {
     line-height: 1;
     padding: 0.35em 0.65em;
     border-radius: 50rem;
-    color: $text-primary-colour;
-    background-color: $tag-bg-colour;
+    color: $tx;
+    background-color: $tag-bg;
     white-space: nowrap;
 }
 
@@ -179,7 +196,7 @@ hr {
     &:hover,
     &:focus-visible,
     &[aria-expanded="true"] {
-        background-color: $bg-secondary-colour;
+        background-color: $ui;
     }
 }
 
@@ -200,13 +217,13 @@ hr {
     font-family: "JetBrains Mono", monospace;
     font-size: 14px;
     text-transform: uppercase;
-    color: $text-muted-colour;
-    @include hover-colour($brown-3);
+    color: $tx-faint;
+    @include hover-colour($accent);
 
     .when-open { display: none; }
 
     &[aria-expanded="true"] {
-        color: $brown-3;
+        color: $accent;
         .when-open { display: inline; }
         .when-closed { display: none; }
     }
@@ -228,9 +245,10 @@ hr {
 }
 
 // Utilities
-.text-primary-colour { color: $text-primary-colour; }
-.text-secondary-colour { color: $brown-3; }
-.text-highlight-colour { color: $brown-4; }
+.text-primary-colour { color: $tx; }
+.text-secondary-colour { color: $accent; }
+.text-highlight-colour { color: $accent-light; }
+.text-muted-colour { color: $tx-muted; }
 
 .font-jetbrains-mono {
     font-family: "JetBrains Mono", monospace;

@@ -1,8 +1,8 @@
 body {
   font-family: "Fira Sans", sans-serif;
   font-size: 18px;
-  background-color: #111317;
-  color: #c9bebb;
+  background-color: #100F0F;
+  color: #CECDC3;
   margin-top: 100px;
   padding-bottom: 200px;
 }
@@ -12,22 +12,27 @@ p, h1, h2, h3 {
 }
 
 a {
-  color: #c9bebb;
+  color: #CECDC3;
   text-decoration: none;
   transition: all 0.2s ease-in;
 }
 a:hover, a:focus-visible {
-  color: #CA733D;
+  color: #E47DA8;
 }
 
 :focus-visible {
-  outline: 2px solid #CA733D;
+  outline: 2px solid #E47DA8;
   outline-offset: 2px;
   border-radius: 2px;
 }
 
+::selection {
+  background-color: #39172B;
+  color: #CECDC3;
+}
+
 hr {
-  border: 1px solid #24272a;
+  border: 1px solid #282726;
 }
 
 .container {
@@ -42,7 +47,7 @@ hr {
 .section-title {
   font-size: inherit;
   font-weight: 500;
-  color: #CA733D;
+  color: #E47DA8;
   padding-bottom: 1.5rem;
 }
 
@@ -81,35 +86,35 @@ hr {
   transition: all 0.2s ease-in;
 }
 .link-button:hover, .link-button:focus-visible {
-  color: #CA733D;
+  color: #E47DA8;
 }
 
 .youtube-button {
   transition: all 0.2s ease-in;
 }
 .youtube-button:hover, .youtube-button:focus-visible {
-  color: #d64c4c;
+  color: #D14D41;
 }
 
 .twitch-button {
   transition: all 0.2s ease-in;
 }
 .twitch-button:hover, .twitch-button:focus-visible {
-  color: #b13ab5;
+  color: #8B7EC8;
 }
 
 .instagram-button {
   transition: all 0.2s ease-in;
 }
 .instagram-button:hover, .instagram-button:focus-visible {
-  color: #da6e97;
+  color: #CE5D97;
 }
 
 .anilist-button {
   transition: all 0.2s ease-in;
 }
 .anilist-button:hover, .anilist-button:focus-visible {
-  color: #6c88dc;
+  color: #4385BE;
 }
 
 .entry {
@@ -153,8 +158,8 @@ hr {
   line-height: 1;
   padding: 0.35em 0.65em;
   border-radius: 50rem;
-  color: #c9bebb;
-  background-color: #3d2d22;
+  color: #CECDC3;
+  background-color: #39172B;
   white-space: nowrap;
 }
 
@@ -179,7 +184,7 @@ hr {
   transition: all 0.2s ease-in;
 }
 .project-toggle:hover, .project-toggle:focus-visible, .project-toggle[aria-expanded=true] {
-  background-color: #24272a;
+  background-color: #282726;
 }
 
 .project-body {
@@ -203,17 +208,17 @@ hr {
   font-family: "JetBrains Mono", monospace;
   font-size: 14px;
   text-transform: uppercase;
-  color: rgb(59, 63, 69);
+  color: #6F6E69;
   transition: all 0.2s ease-in;
 }
 .expand-button:hover, .expand-button:focus-visible {
-  color: #CA733D;
+  color: #E47DA8;
 }
 .expand-button .when-open {
   display: none;
 }
 .expand-button[aria-expanded=true] {
-  color: #CA733D;
+  color: #E47DA8;
 }
 .expand-button[aria-expanded=true] .when-open {
   display: inline;
@@ -238,15 +243,19 @@ hr {
 }
 
 .text-primary-colour {
-  color: #c9bebb;
+  color: #CECDC3;
 }
 
 .text-secondary-colour {
-  color: #CA733D;
+  color: #E47DA8;
 }
 
 .text-highlight-colour {
-  color: #D18B69;
+  color: #F4A4C2;
+}
+
+.text-muted-colour {
+  color: #878580;
 }
 
 .font-jetbrains-mono {

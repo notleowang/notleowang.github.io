@@ -10,6 +10,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Meta description and social preview tags.
 
 ### Changed
+- Switched colour scheme to the Flexoki dark palette with a magenta accent.
 - Removed "Open for work" and job-search wording; tightened About copy.
 - Merged duplicate desktop/mobile markup into a single responsive layout.
 - Project and hobby toggles are now keyboard-accessible buttons.
