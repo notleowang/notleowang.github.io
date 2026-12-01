@@ -16,6 +16,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Removed "Open for work" and job-search wording; tightened About copy.
 - Hid the About section while it is rewritten.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
+- Shortened the contact line to "Get in touch."
 - Merged duplicate desktop/mobile markup into a single responsive layout.
 - Project and hobby toggles are now keyboard-accessible buttons.
 - Trimmed font weights loaded from Google Fonts.
