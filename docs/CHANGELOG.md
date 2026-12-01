@@ -6,7 +6,7 @@ Not following any standard format. This is more for just keeping a personal reco
 
 ## 12-01-2026
 ### Added
-- Software Engineer role at Improving.
+- Software Engineer role at Improving, contracted to AWS.
 - Graduation date (04/2024) to Education.
 - Meta description and social preview tags.
 

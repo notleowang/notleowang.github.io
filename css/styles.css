@@ -137,7 +137,7 @@ hr {
 .entry-header {
   display: grid;
   grid-template-columns: 1fr auto;
-  grid-template-areas: "title date" "org   org";
+  grid-template-areas: "title  date" "org    org" "client client";
   align-items: center;
 }
 
@@ -152,6 +152,10 @@ hr {
 .entry-org {
   grid-area: org;
   justify-self: start;
+}
+
+.entry-client {
+  grid-area: client;
 }
 
 .tags {
@@ -274,7 +278,7 @@ hr {
 @media (max-width: 485px) {
   .entry-header {
     grid-template-columns: 1fr;
-    grid-template-areas: "title" "org" "date";
+    grid-template-areas: "title" "org" "client" "date";
   }
   .contact-email {
     font-size: 1.2rem;

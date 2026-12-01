@@ -165,14 +165,16 @@ hr {
     display: grid;
     grid-template-columns: 1fr auto;
     grid-template-areas:
-        "title date"
-        "org   org";
+        "title  date"
+        "org    org"
+        "client client";
     align-items: center;
 }
 
 .entry-title { grid-area: title; }
 .entry-date { grid-area: date; }
 .entry-org { grid-area: org; justify-self: start; }
+.entry-client { grid-area: client; }
 
 // Tags
 .tags {
@@ -281,6 +283,7 @@ hr {
         grid-template-areas:
             "title"
             "org"
+            "client"
             "date";
     }
 
