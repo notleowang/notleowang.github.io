@@ -89,6 +89,12 @@ $fs-xs: 0.75rem;             // 12px tags, expand toggles
 $fs-email: 1.75rem;          // 28px contact email
 $fs-email-mobile: 1.2rem;
 
+// Font weights. Thin by default: light body text, medium for emphasis.
+// Small (14px and under) and muted text stays at regular so it doesn't wash out.
+$fw-light: 300;              // body text
+$fw-regular: 400;            // small/muted text, mono labels, large display text
+$fw-medium: 500;             // titles and section headings
+
 // Spacing scale (4px steps). Each size has one job, and each level is
 // at least twice the one below it so groupings read at a glance.
 $space-1: 0.25rem;           //  4px  tiny nudges (date above title, meta line)
@@ -132,6 +138,7 @@ html {
 body {
     font-family: "Fira Sans", sans-serif;
     font-size: $fs-base;
+    font-weight: $fw-light;
     background-color: $bg;
     color: $tx;
     margin-top: $space-8;
@@ -140,6 +147,12 @@ body {
 
 p, h1, h2, h3 {
     margin: 0;
+}
+
+// Large display text can be lighter than titles without losing legibility
+h1,
+.contact-email {
+    font-weight: $fw-regular;
 }
 
 a {
@@ -187,19 +200,19 @@ hr {
 // Headings styled to match the original paragraph look
 .section-title {
     font-size: inherit;
-    font-weight: 500;
+    font-weight: $fw-medium;
     color: $accent;
     padding-bottom: $space-6;
 }
 
 .entry-title {
     font-size: inherit;
-    font-weight: 500;
+    font-weight: $fw-medium;
 }
 
 .stack-title {
     font-size: inherit;
-    font-weight: 400;
+    font-weight: $fw-regular;
     padding-bottom: $space-6;
 }
 
@@ -227,6 +240,7 @@ hr {
     background-color: transparent;
     font-family: "JetBrains Mono", monospace;
     font-size: $fs-sm;
+    font-weight: $fw-regular;
     line-height: 1;
     text-transform: uppercase;
     transition: $transition;
@@ -253,10 +267,11 @@ hr {
     margin-bottom: $space-16;
     font-family: "JetBrains Mono", monospace;
     font-size: $fs-sm;
+    font-weight: $fw-regular;
 }
 
 .site-nav-name {
-    font-weight: 500;
+    font-weight: $fw-medium;
 }
 
 // Light/dark toggle: a small circle, white in dark mode and black in light mode.
@@ -320,7 +335,7 @@ hr {
 }
 
 .post-link {
-    font-weight: 500;
+    font-weight: $fw-medium;
 }
 
 .post-header {
@@ -338,7 +353,7 @@ hr {
 
     h2, h3 {
         font-size: inherit;
-        font-weight: 600;
+        font-weight: $fw-medium;
         color: $accent;
         margin-top: $space-8;
     }
@@ -397,7 +412,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 }
 
 .entry-title { grid-area: title; }
-.entry-date { grid-area: date; color: $tx-muted; }   // muted so the titles lead
+.entry-date { grid-area: date; color: $tx-muted; font-weight: $fw-regular; }   // muted so the titles lead
 .entry-org { grid-area: org; justify-self: start; }
 .entry-client { grid-area: client; }
 .entry-meta { grid-area: meta; }
@@ -406,6 +421,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 .entry-client,
 .entry-meta {
     font-size: $fs-sm;
+    font-weight: $fw-regular;
     margin-top: $space-1;
 }
 .entry > .tags { grid-area: tags; margin-top: $space-2; }
@@ -429,6 +445,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
     color: $tx;
     background-color: $tag-bg;
     white-space: nowrap;
+    font-weight: $fw-regular;
 }
 
 // Small spacing helpers used in the HTML (instead of Bootstrap's pb-4, row-gap-3, gap-2, py-2)
@@ -514,6 +531,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
     list-style: none;
     margin: 0;
     padding: 0;
+    font-weight: $fw-regular;
 }
 
 .contact-email {
@@ -531,6 +549,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 
 .font-jetbrains-mono {
     font-family: "JetBrains Mono", monospace;
+    font-weight: $fw-regular;
 }
 
 .fs-7 {
