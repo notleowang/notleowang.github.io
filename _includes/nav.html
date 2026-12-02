@@ -1,11 +1,15 @@
 <div class="container">
     <header class="site-nav">
         <a class="site-nav-name" href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>leo wang</a>
-        <nav aria-label="Main">
-            <ul class="site-nav-links">
-                <li><a href="{{ '/about/' | relative_url }}"{% if page.url contains "/about/" %} aria-current="page"{% endif %}>About</a></li>
-                <li><a href="{{ '/writing/' | relative_url }}"{% if page.url contains "/writing/" %} aria-current="page"{% endif %}>Writing</a></li>
-            </ul>
-        </nav>
+        <div class="site-nav-end">
+            <nav aria-label="Main">
+                <ul class="site-nav-links">
+                    <li><a href="{{ '/about/' | relative_url }}"{% if page.url contains "/about/" %} aria-current="page"{% endif %}>About</a></li>
+                    <li><a href="{{ '/writing/' | relative_url }}"{% if page.url contains "/writing/" %} aria-current="page"{% endif %}>Writing</a></li>
+                </ul>
+            </nav>
+            <!-- Shown by the theme script in _layouts/default.html; stays hidden if JavaScript is off -->
+            <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode" hidden></button>
+        </div>
     </header>
 </div>

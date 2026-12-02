@@ -1,34 +1,85 @@
 // Flexoki palette (https://stephango.com/flexoki)
 $flexoki-black: #100F0F;
+$flexoki-paper: #FFFCF0;
+$flexoki-950: #1C1B1A;
 $flexoki-900: #282726;
 $flexoki-800: #403E3C;
 $flexoki-600: #6F6E69;
 $flexoki-500: #878580;
+$flexoki-300: #B7B5AC;
 $flexoki-200: #CECDC3;
+$flexoki-150: #DAD8CE;
+$flexoki-100: #E6E4D9;
 
 $flexoki-red-400: #D14D41;
+$flexoki-red-600: #AF3029;
 $flexoki-blue-400: #4385BE;
+$flexoki-blue-600: #205EA6;
 $flexoki-purple-400: #8B7EC8;
+$flexoki-purple-600: #5E409D;
+$flexoki-magenta-100: #FCCFDA;
 $flexoki-magenta-200: #F4A4C2;
 $flexoki-magenta-300: #E47DA8;
 $flexoki-magenta-400: #CE5D97;
+$flexoki-magenta-500: #B74583;
+$flexoki-magenta-600: #A02F6F;
 $flexoki-magenta-900: #39172B;
 
-// Semantic roles (Flexoki dark theme mapping)
-$bg: $flexoki-black;          // page background
-$ui: $flexoki-900;            // borders, hover surfaces
-$ui-strong: $flexoki-800;     // button borders
-$tx: $flexoki-200;            // primary text
-$tx-muted: $flexoki-500;      // secondary text
-$tx-faint: $flexoki-600;      // de-emphasized controls
-$accent: $flexoki-magenta-300;
-$accent-light: $flexoki-magenta-200;
-$tag-bg: $flexoki-magenta-900;
+// Themes. Dark is the default; light applies when <html data-theme="light">.
+// Flexoki's guidance: dark themes use the 400 accent shades, light themes the 600 shades.
+:root {
+    color-scheme: dark;
+    --bg: #{$flexoki-black};
+    --ui: #{$flexoki-900};
+    --ui-strong: #{$flexoki-800};
+    --tx: #{$flexoki-200};
+    --tx-muted: #{$flexoki-500};
+    --tx-faint: #{$flexoki-600};
+    --accent: #{$flexoki-magenta-300};
+    --accent-light: #{$flexoki-magenta-200};
+    --tag-bg: #{$flexoki-magenta-900};
+    --toggle: #{$flexoki-paper};
+    --icon-filter: none;
+    --youtube: #{$flexoki-red-400};
+    --twitch: #{$flexoki-purple-400};
+    --instagram: #{$flexoki-magenta-400};
+    --anilist: #{$flexoki-blue-400};
+}
 
-$youtube-colour: $flexoki-red-400;
-$twitch-colour: $flexoki-purple-400;
-$instagram-colour: $flexoki-magenta-400;
-$anilist-colour: $flexoki-blue-400;
+[data-theme="light"] {
+    color-scheme: light;
+    --bg: #{$flexoki-paper};
+    --ui: #{$flexoki-100};
+    --ui-strong: #{$flexoki-300};
+    --tx: #{$flexoki-black};
+    --tx-muted: #{$flexoki-600};
+    --tx-faint: #{$flexoki-500};
+    --accent: #{$flexoki-magenta-500};       // pinkest magenta that still passes 4.5:1 on paper
+    --accent-light: #{$flexoki-magenta-400};
+    --tag-bg: #{$flexoki-magenta-100};
+    --toggle: #{$flexoki-black};
+    --icon-filter: invert(1);
+    --youtube: #{$flexoki-red-600};
+    --twitch: #{$flexoki-purple-600};
+    --instagram: #{$flexoki-magenta-600};
+    --anilist: #{$flexoki-blue-600};
+}
+
+// Semantic roles used throughout the stylesheet
+$bg: var(--bg);               // page background
+$ui: var(--ui);               // borders, hover surfaces
+$ui-strong: var(--ui-strong); // button borders
+$tx: var(--tx);               // primary text
+$tx-muted: var(--tx-muted);   // secondary text
+$tx-faint: var(--tx-faint);   // de-emphasized controls
+$accent: var(--accent);
+$accent-light: var(--accent-light);
+$tag-bg: var(--tag-bg);
+
+$youtube-colour: var(--youtube);
+$twitch-colour: var(--twitch);
+$instagram-colour: var(--instagram);
+$anilist-colour: var(--anilist);
 
 // Type scale (rem so text follows the visitor's browser font size)
 $fs-base: 1.125rem;          // 18px body text
@@ -177,7 +228,7 @@ hr {
 .site-nav {
     display: flex;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: center;
     gap: 1rem;
     padding-bottom: 1rem;
     margin-bottom: 4rem;
@@ -187,6 +238,32 @@ hr {
 
 .site-nav-name {
     font-weight: 500;
+}
+
+// Light/dark toggle: a small circle, white in dark mode and black in light mode.
+// The dot is 8px, but padding keeps the clickable area at 24px so it's still easy to tap.
+.site-nav-end {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.theme-toggle {
+    @include button-reset;
+    box-sizing: content-box;
+    width: 8px;
+    height: 8px;
+    padding: 8px;
+    margin-right: -8px;          // keep the dot's edge aligned with the column
+    border-radius: 50%;
+    background-color: var(--toggle);
+    background-clip: content-box;
+    cursor: pointer;
+    transition: transform 0.2s ease-in;
+
+    &:hover {
+        transform: scale(1.25);
+    }
 }
 
 .site-nav-links {
@@ -350,6 +427,7 @@ hr {
 
 .icon {
     display: block;
+    filter: var(--icon-filter);
 }
 
 // Hobby expand toggles

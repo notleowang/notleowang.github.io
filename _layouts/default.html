@@ -17,6 +17,15 @@
         <meta property="og:description" content="{{ page_description | escape }}">
         <meta property="og:url" content="{{ page.url | absolute_url }}">
         <meta name="theme-color" content="#100F0F">
+        <script>
+            // Apply the saved theme (or the system preference) before the page paints, to avoid a flash.
+            (function () {
+                var saved = null;
+                try { saved = localStorage.getItem("theme"); } catch (e) {}
+                var prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+                document.documentElement.setAttribute("data-theme", saved || (prefersLight ? "light" : "dark"));
+            })();
+        </script>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -28,6 +37,44 @@
         {% include nav.html %}
 
         {{ content }}
+
+        <script>
+            // Light/dark toggle in the navbar. The choice is remembered in localStorage.
+            (function () {
+                var root = document.documentElement;
+                var button = document.querySelector(".theme-toggle");
+                var meta = document.querySelector('meta[name="theme-color"]');
+                if (!button) return;
+
+                function apply(theme) {
+                    root.setAttribute("data-theme", theme);
+                    var label = "Switch to " + (theme === "dark" ? "light" : "dark") + " mode";
+                    button.setAttribute("aria-label", label);
+                    button.setAttribute("title", label);
+                    if (meta) meta.setAttribute("content", theme === "dark" ? "#100F0F" : "#FFFCF0");
+                }
+
+                function saved() {
+                    try { return localStorage.getItem("theme"); } catch (e) { return null; }
+                }
+
+                apply(root.getAttribute("data-theme") || "dark");
+                button.hidden = false;
+
+                button.addEventListener("click", function () {
+                    var theme = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+                    try { localStorage.setItem("theme", theme); } catch (e) {}
+                    apply(theme);
+                });
+
+                // Follow system changes until the visitor picks a theme themselves.
+                if (window.matchMedia) {
+                    window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", function (e) {
+                        if (!saved()) apply(e.matches ? "light" : "dark");
+                    });
+                }
+            })();
+        </script>
 
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     </body>
