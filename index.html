@@ -92,19 +92,7 @@ title: Leo Wang
 
         <section class="col-12" aria-labelledby="projects-title">
             <h2 id="projects-title" class="section-title">Projects.</h2>
-            <!-- Generated from the files in _projects/ (sorted by "order"). Each name links to its own page. -->
-            <div class="project-index">
-                {%- assign projects = site.projects | sort: "order" %}
-                {%- for project in projects %}
-                <div class="entry">
-                    <div class="entry-header">
-                        <p class="entry-date font-jetbrains-mono text-sm">{{ project.dates | escape }}</p>
-                        <h3 class="entry-title"><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
-                        <p class="entry-meta text-muted-colour">{{ project.summary | escape }}</p>
-                    </div>
-                </div>
-                {%- endfor %}
-            </div>
+            {% include project-list.html %}
         </section>
 
         <section class="col-12 text-sm font-jetbrains-mono" aria-labelledby="stack-title">

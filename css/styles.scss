@@ -274,6 +274,7 @@ hr {
 
 .site-nav-name {
     font-weight: $fw-medium;
+    white-space: nowrap;
 }
 
 // Light/dark toggle: a small circle, white in dark mode and black in light mode.
@@ -575,6 +576,19 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 }
 
 @media (max-width: $mobile-breakpoint) {
+    // Keep the navbar on one line on narrow screens
+    .site-nav {
+        font-size: $fs-xs;
+    }
+
+    .site-nav-links {
+        gap: $space-4;
+    }
+
+    .site-nav-end {
+        gap: $space-2;
+    }
+
     // On phones there's no room for two columns, so the date sits above the title
     .entry {
         grid-template-columns: 1fr;

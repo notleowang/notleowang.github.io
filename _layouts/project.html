@@ -4,7 +4,7 @@ layout: default
 <main class="container">
     <article class="project-page">
         <header class="post-header">
-            <p class="back-link text-sm font-jetbrains-mono"><a href="{{ '/' | relative_url }}#projects-title">← Projects</a></p>
+            <p class="back-link text-sm font-jetbrains-mono"><a href="{{ '/projects/' | relative_url }}">← Projects</a></p>
             <h1 class="post-title text-secondary-colour">{{ page.title | escape }}</h1>
             <p class="project-page-meta text-sm text-muted-colour">{{ page.type | escape }} · <span class="font-jetbrains-mono">{{ page.dates | escape }}</span></p>
             {%- if page.github or page.website %}

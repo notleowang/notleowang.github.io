@@ -202,6 +202,7 @@ hr {
 
 .site-nav-name {
   font-weight: 500;
+  white-space: nowrap;
 }
 
 .site-nav-end {
@@ -523,6 +524,15 @@ hr {
 }
 
 @media (max-width: 485px) {
+  .site-nav {
+    font-size: 0.75rem;
+  }
+  .site-nav-links {
+    gap: 1rem;
+  }
+  .site-nav-end {
+    gap: 0.5rem;
+  }
   .entry {
     grid-template-columns: 1fr;
     grid-template-areas: "date" "title" "org" "client" "meta" "tags";
