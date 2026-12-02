@@ -235,7 +235,7 @@ hr {
 .entry-header {
   display: grid;
   grid-template-columns: 1fr auto;
-  grid-template-areas: "title  date" "org    org" "client client";
+  grid-template-areas: "title  date" "org    org" "client client" "meta   meta";
   align-items: center;
 }
 
@@ -254,6 +254,12 @@ hr {
 
 .entry-client {
   grid-area: client;
+}
+
+.entry-meta {
+  grid-area: meta;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
 }
 
 .tags {
@@ -377,7 +383,7 @@ hr {
 @media (max-width: 485px) {
   .entry-header {
     grid-template-columns: 1fr;
-    grid-template-areas: "title" "org" "client" "date";
+    grid-template-areas: "title" "org" "client" "meta" "date";
   }
   .contact-email {
     font-size: 1.2rem;

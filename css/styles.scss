@@ -287,7 +287,8 @@ hr {
     grid-template-areas:
         "title  date"
         "org    org"
-        "client client";
+        "client client"
+        "meta   meta";
     align-items: center;
 }
 
@@ -295,6 +296,7 @@ hr {
 .entry-date { grid-area: date; }
 .entry-org { grid-area: org; justify-self: start; }
 .entry-client { grid-area: client; }
+.entry-meta { grid-area: meta; font-size: $fs-sm; margin-top: 0.25rem; }
 
 // Tags
 .tags {
@@ -405,6 +407,7 @@ hr {
             "title"
             "org"
             "client"
+            "meta"
             "date";
     }
 
