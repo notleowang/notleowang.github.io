@@ -26,6 +26,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Unified spacing on a 4px scale (4/8/16/24/32/64px) with one job per size, replacing ad-hoc values and Bootstrap spacing utilities.
 - Education and Experience use a two-column layout on desktop: dates on the left, details on the right.
 - Added a "How I work" section to the About page (placeholder for now).
+- Moved the GitHub/LinkedIn/Resume buttons closer to the header, matching the name-to-intro spacing.
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."

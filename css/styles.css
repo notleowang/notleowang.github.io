@@ -87,6 +87,10 @@ hr {
   margin-top: 1.5rem;
 }
 
+.hero-links {
+  margin-top: 1.5rem;
+}
+
 .sections {
   --bs-gutter-y: 4rem;
 }

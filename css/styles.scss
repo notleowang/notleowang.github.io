@@ -173,6 +173,11 @@ hr {
     margin-top: $space-6;
 }
 
+// Social buttons sit in the header with the same gap as the name-to-intro gap
+.hero-links {
+    margin-top: $space-6;
+}
+
 // Vertical rhythm between top-level sections on every page
 // (replaces Bootstrap's gy-5, which is 48px and not on this scale)
 .sections {
