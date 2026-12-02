@@ -36,6 +36,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Projects page at /projects/, linked in the navbar (navbar text is slightly smaller on phones so it stays on one line).
 - Experience entries show how many months each role lasted under the dates (the current role updates automatically).
 - Rewrote the About page text: Motivation and How I work sections, and Hobbies is now "Outside of work".
+- Added a short greeting under the About heading.
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
