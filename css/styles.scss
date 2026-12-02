@@ -401,14 +401,19 @@ hr {
 }
 
 @media (max-width: $mobile-breakpoint) {
+    // On phones the date moves above the title, left-aligned
     .entry-header {
         grid-template-columns: 1fr;
         grid-template-areas:
+            "date"
             "title"
             "org"
             "client"
-            "meta"
-            "date";
+            "meta";
+    }
+
+    .entry-date {
+        margin-bottom: 0.25rem;
     }
 
     .contact-email {

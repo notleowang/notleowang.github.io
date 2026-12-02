@@ -383,7 +383,10 @@ hr {
 @media (max-width: 485px) {
   .entry-header {
     grid-template-columns: 1fr;
-    grid-template-areas: "title" "org" "client" "meta" "date";
+    grid-template-areas: "date" "title" "org" "client" "meta";
+  }
+  .entry-date {
+    margin-bottom: 0.25rem;
   }
   .contact-email {
     font-size: 1.2rem;
