@@ -35,6 +35,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Projects are a compact list on Home, separated by thin rules; each links to its own page (built from `_projects/`).
 - Projects page at /projects/, linked in the navbar (navbar text is slightly smaller on phones so it stays on one line).
 - Experience entries show how many months each role lasted under the dates (the current role updates automatically).
+- Rewrote the About page text: Motivation and How I work sections, and Hobbies is now "Outside of work".
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
