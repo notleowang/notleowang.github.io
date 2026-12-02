@@ -21,6 +21,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Added office location and work arrangement to each Experience entry, and matched the Education location style.
 - On mobile, Education and Experience dates sit above each entry.
 - Removed the divider line under the navbar.
+- Date ranges use an en dash (–) instead of a hyphen.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
 - Browser tab titles use a centre dot (·) separator; Home tab title is now just "Leo Wang".
