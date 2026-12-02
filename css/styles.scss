@@ -81,13 +81,12 @@ $twitch-colour: var(--twitch);
 $instagram-colour: var(--instagram);
 $anilist-colour: var(--anilist);
 
-// Type scale (rem so text follows the visitor's browser font size)
-$fs-base: 1.125rem;          // 18px body text
-$fs-intro: 1rem;             // 16px secondary lines under the header
-$fs-sm: 0.875rem;            // 14px mono UI: dates, buttons, stack
-$fs-xs: 0.75rem;             // 12px tags, expand toggles
-$fs-email: 1.75rem;          // 28px contact email
-$fs-email-mobile: 1.2rem;
+// Type scale: five sizes, one job each (rem so text follows the visitor's browser font size)
+$fs-display: clamp(1.75rem, 1.375rem + 1.5vw, 2.5rem);  // 28px on phones up to 40px: page titles
+$fs-lg: 1.75rem;             // 28px  contact email (one-off call to action)
+$fs-base: 1.125rem;          // 18px  all reading text: body, titles, section headings, intro
+$fs-sm: 0.875rem;            // 14px  supporting info: dates, details, nav, Stack
+$fs-xs: 0.75rem;             // 12px  labels: tags, buttons, toggles
 
 // Font weights. Thin by default: light body text, medium for emphasis.
 // Small (14px and under) and muted text stays at regular so it doesn't wash out.
@@ -155,6 +154,10 @@ h1,
     font-weight: $fw-regular;
 }
 
+h1 {
+    font-size: $fs-display;
+}
+
 a {
     color: $tx;
     text-decoration: none;
@@ -182,7 +185,6 @@ hr {
 }
 
 .intro {
-    font-size: $fs-intro;
     margin-top: $space-6;
 }
 
@@ -536,7 +538,8 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 
 .contact-email {
     display: inline-block;
-    font-size: $fs-email;
+    font-size: $fs-lg;
+    line-height: 1.2;
     margin: 0;
     overflow-wrap: anywhere;
 }
@@ -552,8 +555,12 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
     font-weight: $fw-regular;
 }
 
-.fs-7 {
+.text-sm {
     font-size: $fs-sm;
+}
+
+.text-xs {
+    font-size: $fs-xs;
 }
 
 @media (max-width: $mobile-breakpoint) {
@@ -574,7 +581,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
     }
 
     .contact-email {
-        font-size: $fs-email-mobile;
+        font-size: $fs-base;
     }
 }
 
