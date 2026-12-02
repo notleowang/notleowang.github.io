@@ -38,6 +38,10 @@ $fs-xs: 0.75rem;             // 12px tags, expand toggles
 $fs-email: 1.75rem;          // 28px contact email
 $fs-email-mobile: 1.2rem;
 
+// Layout
+$content-width: 41.625rem;   // 666px: 37em of 18px text, matching stephango.com's reading width
+$page-padding: 44px;         // side padding, keeps text off the edges on small screens
+
 $mobile-breakpoint: 485px;
 $transition: all 0.2s ease-in;
 
@@ -100,8 +104,8 @@ hr {
 }
 
 .container {
-    max-width: 570px;
-    padding: 0 44px;
+    max-width: calc(#{$content-width} + 2 * #{$page-padding});
+    padding: 0 $page-padding;
 }
 
 .intro {

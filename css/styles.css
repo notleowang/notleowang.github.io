@@ -40,7 +40,7 @@ hr {
 }
 
 .container {
-  max-width: 570px;
+  max-width: calc(41.625rem + 2 * 44px);
   padding: 0 44px;
 }
 
