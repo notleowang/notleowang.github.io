@@ -23,6 +23,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Removed the divider line under the navbar.
 - Date ranges use an en dash (–) instead of a hyphen.
 - Experience entries are separated by whitespace instead of divider lines.
+- Unified spacing on a 4px scale (4/8/16/24/32/64px) with one job per size, replacing ad-hoc values and Bootstrap spacing utilities.
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."

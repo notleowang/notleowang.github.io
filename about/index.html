@@ -4,7 +4,7 @@ title: About · Leo Wang
 description: About Leo Wang, including hobbies outside of work.
 ---
 <main class="container">
-    <div class="row gy-5">
+    <div class="row sections">
         <header class="col-12">
             <h1 class="text-secondary-colour">About.</h1>
             <!-- Intro paragraph goes here once it's written. -->
@@ -12,14 +12,16 @@ description: About Leo Wang, including hobbies outside of work.
 
         <section class="col-12" aria-labelledby="hobbies-title">
             <h2 id="hobbies-title" class="section-title">Hobbies!</h2>
-            <div class="d-flex flex-column row-gap-3">
+            <div class="hobby-list">
                 <div>
                     <div class="d-flex justify-content-between align-items-center">
                         <h3 class="entry-title">Ultimate Frisbee</h3>
                         <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUltimate" aria-expanded="false" aria-controls="collapseUltimate"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
                     </div>
                     <div class="collapse" id="collapseUltimate">
-                        <p class="pt-2">I played competitive ultimate frisbee in my senior years of high school and later competed nationally on an adult men's team representing British Columbia.</p>
+                        <div class="hobby-body">
+                            <p>I played competitive ultimate frisbee in my senior years of high school and later competed nationally on an adult men's team representing British Columbia.</p>
+                        </div>
                     </div>
                 </div>
                 <div>
@@ -28,7 +30,9 @@ description: About Leo Wang, including hobbies outside of work.
                         <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEspresso" aria-expanded="false" aria-controls="collapseEspresso"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
                     </div>
                     <div class="collapse" id="collapseEspresso">
-                        <p class="pt-2">I enjoy the chemistry and art of espresso. I'm a home barista and have hosted exclusive pop-ups. Let me know if you want recommendations for places to grab a coffee.</p>
+                        <div class="hobby-body">
+                            <p>I enjoy the chemistry and art of espresso. I'm a home barista and have hosted exclusive pop-ups. Let me know if you want recommendations for places to grab a coffee.</p>
+                        </div>
                     </div>
                 </div>
                 <div>
@@ -37,11 +41,13 @@ description: About Leo Wang, including hobbies outside of work.
                         <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContent" aria-expanded="false" aria-controls="collapseContent"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
                     </div>
                     <div class="collapse" id="collapseContent">
-                        <p class="py-2">When I have extra time, I create content on YouTube and Twitch. I like to stream and upload my gaming videos.</p>
-                        <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                            <li><a class="twitch-button button-outline" href="https://www.twitch.tv/notleowang" target="_blank" rel="noopener">Twitch</a></li>
-                            <li><a class="youtube-button button-outline" href="https://www.youtube.com/channel/UCRfvwifW3TthUnQwS53ruWQ" target="_blank" rel="noopener">YouTube</a></li>
-                        </ul>
+                        <div class="hobby-body">
+                            <p>When I have extra time, I create content on YouTube and Twitch. I like to stream and upload my gaming videos.</p>
+                            <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                                <li><a class="twitch-button button-outline" href="https://www.twitch.tv/notleowang" target="_blank" rel="noopener">Twitch</a></li>
+                                <li><a class="youtube-button button-outline" href="https://www.youtube.com/channel/UCRfvwifW3TthUnQwS53ruWQ" target="_blank" rel="noopener">YouTube</a></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
                 <div>
@@ -50,10 +56,12 @@ description: About Leo Wang, including hobbies outside of work.
                         <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePhotography" aria-expanded="false" aria-controls="collapsePhotography"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
                     </div>
                     <div class="collapse" id="collapsePhotography">
-                        <p class="py-2">I like to take photos when I travel, particularly street photography and portraits. I share my photos and the thought process behind certain compositions on Instagram.</p>
-                        <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                            <li><a class="instagram-button button-outline" href="https://www.instagram.com/leo_dcim" target="_blank" rel="noopener">Instagram</a></li>
-                        </ul>
+                        <div class="hobby-body">
+                            <p>I like to take photos when I travel, particularly street photography and portraits. I share my photos and the thought process behind certain compositions on Instagram.</p>
+                            <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                                <li><a class="instagram-button button-outline" href="https://www.instagram.com/leo_dcim" target="_blank" rel="noopener">Instagram</a></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
                 <div>
@@ -62,10 +70,12 @@ description: About Leo Wang, including hobbies outside of work.
                         <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAnime" aria-expanded="false" aria-controls="collapseAnime"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
                     </div>
                     <div class="collapse" id="collapseAnime">
-                        <p class="py-2">A lot of my free time is spent watching Japanese animation. My childhood was built heavily on anime, and today I still watch it and track, score, and review what I watch. My full watch history is on AniList for those interested.</p>
-                        <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                            <li><a class="anilist-button button-outline" href="https://anilist.co/user/notleowang/" target="_blank" rel="noopener">AniList</a></li>
-                        </ul>
+                        <div class="hobby-body">
+                            <p>A lot of my free time is spent watching Japanese animation. My childhood was built heavily on anime, and today I still watch it and track, score, and review what I watch. My full watch history is on AniList for those interested.</p>
+                            <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                                <li><a class="anilist-button button-outline" href="https://anilist.co/user/notleowang/" target="_blank" rel="noopener">AniList</a></li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
