@@ -9,6 +9,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Software Engineer role at Improving, contracted to AWS.
 - Graduation date (04/2024) to Education.
 - Meta description and social preview tags.
+- Navbar shared across pages, and a Writing page for future blog posts (site now uses Jekyll layouts).
 
 ### Changed
 - Switched colour scheme to the Flexoki dark palette with a magenta accent.

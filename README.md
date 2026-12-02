@@ -6,6 +6,19 @@ Personal website to introduce myself.
 ![Bootstrap][Bootstrap-Badge]
 ![Sass][Sass-Badge]
 
+## Writing
+The site is built by GitHub Pages with Jekyll. To publish a post, add a Markdown file to `_posts/` named `YYYY-MM-DD-title.md`:
+
+```markdown
+---
+layout: post
+title: My post title
+---
+Post content in Markdown.
+```
+
+It will appear on `/writing/` automatically. Shared page structure lives in `_layouts/`, and the navbar is in `_includes/nav.html`.
+
 ## Acknowledgements
 - [ImgShields](https://shields.io/) for the badges.
 - [SVGRepo](https://www.svgrepo.com/vectors/hiking/) and [Bootstrap Icons](https://icons.getbootstrap.com/) for icons.

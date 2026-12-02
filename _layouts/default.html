@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        {%- if page.layout == "post" -%}
+            {%- assign page_title = page.title | append: " | " | append: site.title -%}
+        {%- else -%}
+            {%- assign page_title = page.title | default: site.title -%}
+        {%- endif -%}
+        {%- assign page_description = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
+        <title>{{ page_title | escape }}</title>
+        <meta name="description" content="{{ page_description | escape }}">
+        <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+        <meta property="og:title" content="{{ page_title | escape }}">
+        <meta property="og:description" content="{{ page_description | escape }}">
+        <meta property="og:url" content="{{ page.url | absolute_url }}">
+        <meta name="theme-color" content="#100F0F">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <link rel="stylesheet" href="{{ '/css/styles.css' | relative_url }}">
+    </head>
+
+    <body>
+        {% include nav.html %}
+
+        {{ content }}
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>

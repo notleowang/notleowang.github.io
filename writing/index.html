@@ -1,0 +1,27 @@
+---
+layout: default
+title: Writing | Leo Wang
+description: Writing by Leo Wang.
+---
+<main class="container">
+    <div class="row gy-5">
+        <header class="col-12">
+            <h1 class="text-secondary-colour">Writing.</h1>
+        </header>
+
+        <section class="col-12" aria-label="Posts">
+            {% if site.posts.size > 0 %}
+            <ul class="post-list">
+                {% for post in site.posts %}
+                <li class="post-item">
+                    <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+                    <time class="font-jetbrains-mono fs-7 text-muted-colour" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%m/%Y" }}</time>
+                </li>
+                {% endfor %}
+            </ul>
+            {% else %}
+            <p class="text-muted-colour">Nothing here yet.</p>
+            {% endif %}
+        </section>
+    </div>
+</main>

@@ -1,0 +1,12 @@
+# Jekyll config. GitHub Pages builds this site with Jekyll automatically.
+title: Leo Wang
+description: Leo Wang is a software engineer based in Vancouver, BC, specializing in backend development.
+url: https://notleowang.github.io
+
+# Blog posts go in _posts/YYYY-MM-DD-title.md and are listed on /writing/.
+permalink: /writing/:year/:month/:day/:title/
+
+# Repo files that aren't part of the site.
+exclude:
+  - README.md
+  - docs/

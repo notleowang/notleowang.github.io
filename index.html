@@ -1,293 +1,272 @@
-<!DOCTYPE html>
-
-<html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>Leo Wang | Software Engineer</title>
-        <meta name="description" content="Leo Wang is a software engineer based in Vancouver, BC, specializing in backend development.">
-        <meta property="og:type" content="website">
-        <meta property="og:title" content="Leo Wang | Software Engineer">
-        <meta property="og:description" content="Software engineer based in Vancouver, BC, specializing in backend development.">
-        <meta property="og:url" content="https://notleowang.github.io/">
-        <meta name="theme-color" content="#100F0F">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-        <link rel="stylesheet" href="css/styles.css">
-    </head>
-
-    <body>
-        <main class="container">
-            <div class="row gy-5">
-                <header class="col-12">
-                    <h1 class="text-secondary-colour">Leo Wang<br><span class="text-primary-colour">Software Engineer</span></h1>
-                    <div class="intro text-muted-colour">
-                        <p>Based in Vancouver, BC.</p>
-                        <p>BSc. Computer Science.</p>
-                    </div>
-                </header>
-
-                <nav class="col-12" aria-label="External links">
-                    <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                        <li><a class="link-button button-outline" href="https://www.github.com/notleowang" target="_blank" rel="noopener">Github</a></li>
-                        <li><a class="link-button button-outline" href="https://www.linkedin.com/in/notleowang" target="_blank" rel="noopener">LinkedIn</a></li>
-                        <li><a class="link-button button-outline" href="/Resume.pdf" download>Resume</a></li>
-                    </ul>
-                </nav>
-
-                <!-- About section hidden while it is rewritten; remove "hidden" to show it again. -->
-                <section class="col-12" aria-labelledby="about-title" hidden>
-                    <h2 id="about-title" class="section-title">About.</h2>
-                    <div class="prose">
-                        <p>
-                            I work mostly on the backend. I like hard problems, and I like learning new tools to solve them.
-                            The work I enjoy most is the kind that makes me pick up something I haven't used before.
-                        </p>
-                    </div>
-                </section>
-
-                <section class="col-12" aria-labelledby="education-title">
-                    <h2 id="education-title" class="section-title">Education.</h2>
-                    <div class="entry-header">
-                        <h3 class="entry-title">Bachelor of Science, Computer Science</h3>
-                        <p class="entry-date font-jetbrains-mono fs-7">04/2024</p>
-                        <a class="entry-org" href="https://www.ubc.ca/" target="_blank" rel="noopener">University of British Columbia</a>
-                    </div>
-                    <p>Vancouver, BC</p>
-                </section>
-
-                <section class="col-12" aria-labelledby="experience-title">
-                    <h2 id="experience-title" class="section-title">Experience.</h2>
-
-                    <article class="entry">
-                        <div class="entry-header">
-                            <h3 class="entry-title">Software Engineer</h3>
-                            <p class="entry-date font-jetbrains-mono fs-7">10/2026 - PRESENT</p>
-                            <a class="entry-org" href="https://www.improving.com/" target="_blank" rel="noopener">Improving</a>
-                            <p class="entry-client text-muted-colour">Contracted to Amazon Web Services</p>
-                        </div>
-                        <ul class="tags">
-                            <li class="tag">AWS</li>
-                        </ul>
-                    </article>
-                    <hr>
-
-                    <article class="entry">
-                        <div class="entry-header">
-                            <h3 class="entry-title">Software Engineer</h3>
-                            <p class="entry-date font-jetbrains-mono fs-7">06/2023 - 09/2023</p>
-                            <a class="entry-org" href="https://www.voronoihealthanalytics.com/" target="_blank" rel="noopener">Voronoi Health Analytics</a>
-                        </div>
-                        <ul class="tags">
-                            <li class="tag">backend</li>
-                            <li class="tag">MATLAB</li>
-                            <li class="tag">C++</li>
-                            <li class="tag">databases</li>
-                            <li class="tag">database encryption</li>
-                            <li class="tag">SQL</li>
-                            <li class="tag">Docker</li>
-                        </ul>
-                    </article>
-                    <hr>
-                    <article class="entry">
-                        <div class="entry-header">
-                            <h3 class="entry-title">Software Engineer Intern</h3>
-                            <p class="entry-date font-jetbrains-mono fs-7">01/2022 - 08/2022</p>
-                            <a class="entry-org" href="https://www.voronoihealthanalytics.com/" target="_blank" rel="noopener">Voronoi Health Analytics</a>
-                        </div>
-                        <ul class="tags">
-                            <li class="tag">backend</li>
-                            <li class="tag">Python</li>
-                            <li class="tag">MATLAB</li>
-                            <li class="tag">C++</li>
-                            <li class="tag">HTML/CSS</li>
-                            <li class="tag">JavaScript</li>
-                            <li class="tag">multi-threading</li>
-                            <li class="tag">pandas</li>
-                        </ul>
-                    </article>
-                    <hr>
-                </section>
-
-                <section class="project-section col-12" aria-labelledby="projects-title">
-                    <h2 id="projects-title" class="section-title">Projects.</h2>
-
-                    <article>
-                        <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAniMatch" aria-expanded="false" aria-controls="collapseAniMatch">
-                            <span class="fw-medium">AniMatch</span>
-                            <span class="font-jetbrains-mono fs-7">PRESENT</span>
-                        </button>
-                        <div class="collapse" id="collapseAniMatch">
-                            <div class="project-body">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <p>Anime Recommendation Website</p>
-                                    <a href="https://github.com/notleowang/AniMatch" target="_blank" rel="noopener" aria-label="AniMatch on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
-                                </div>
-                                <p>A service that recommends anime titles based on similar show features using a neural network.</p>
-                                <ul class="tags">
-                                    <li class="tag">Python</li>
-                                    <li class="tag">PyTorch</li>
-                                    <li class="tag">neural networks</li>
-                                    <li class="tag">machine learning</li>
-                                    <li class="tag">OAuth</li>
-                                    <li class="tag">GraphQL</li>
-                                    <li class="tag">Vue</li>
-                                    <li class="tag">JavaScript</li>
-                                    <li class="tag">API</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
-                    <hr>
-                    <article>
-                        <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoffee" aria-expanded="false" aria-controls="collapseCoffee">
-                            <span class="fw-medium">leo_drinks_coffee</span>
-                            <span class="font-jetbrains-mono fs-7">MAINTAINING</span>
-                        </button>
-                        <div class="collapse" id="collapseCoffee">
-                            <div class="project-body">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <p>Journal</p>
-                                    <div class="d-flex gap-2 align-items-center">
-                                        <a href="https://leo-drinks-coffee.vercel.app/" target="_blank" rel="noopener" aria-label="leo_drinks_coffee website"><img src="images/website.svg" class="icon" alt="" width="24" height="24"></a>
-                                        <a href="https://github.com/notleowang/leo-drinks-coffee" target="_blank" rel="noopener" aria-label="leo_drinks_coffee on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
-                                    </div>
-                                </div>
-                                <p>A personal journal where I review espresso drinks from different coffee shops. Currently a work in progress.</p>
-                                <ul class="tags">
-                                    <li class="tag">React</li>
-                                    <li class="tag">Next.js</li>
-                                    <li class="tag">TypeScript</li>
-                                    <li class="tag">Vercel</li>
-                                    <li class="tag">Supabase</li>
-                                    <li class="tag">Postgres</li>
-                                    <li class="tag">HTML/CSS</li>
-                                    <li class="tag">API</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
-                    <hr>
-                    <article>
-                        <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAria" aria-expanded="false" aria-controls="collapseAria">
-                            <span class="fw-medium">Aria</span>
-                            <span class="font-jetbrains-mono fs-7">01/2023 - 12/2023</span>
-                        </button>
-                        <div class="collapse" id="collapseAria">
-                            <div class="project-body">
-                                <div class="d-flex justify-content-between align-items-center">
-                                    <p>Video Game</p>
-                                    <a href="https://github.com/notleowang/Aria" target="_blank" rel="noopener" aria-label="Aria on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
-                                </div>
-                                <p>A story-rich 2D dungeon crawler built by me and four teammates for a university course.</p>
-                                <ul class="tags">
-                                    <li class="tag">C++</li>
-                                    <li class="tag">ImGui</li>
-                                    <li class="tag">UI/UX</li>
-                                    <li class="tag">entity component system</li>
-                                    <li class="tag">OpenGL</li>
-                                    <li class="tag">SDL2</li>
-                                    <li class="tag">game development</li>
-                                </ul>
-                            </div>
-                        </div>
-                    </article>
-                    <hr>
-                </section>
-
-                <section class="col-12" aria-labelledby="hobbies-title">
-                    <h2 id="hobbies-title" class="section-title">Hobbies!</h2>
-                    <div class="d-flex flex-column row-gap-3">
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <h3 class="entry-title">Ultimate Frisbee</h3>
-                                <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUltimate" aria-expanded="false" aria-controls="collapseUltimate"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                            </div>
-                            <div class="collapse" id="collapseUltimate">
-                                <p class="pt-2">I played competitive ultimate frisbee in my senior years of high school and later competed nationally on an adult men's team representing British Columbia.</p>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <h3 class="entry-title">Espresso</h3>
-                                <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEspresso" aria-expanded="false" aria-controls="collapseEspresso"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                            </div>
-                            <div class="collapse" id="collapseEspresso">
-                                <p class="pt-2">I enjoy the chemistry and art of espresso. I'm a home barista and have hosted exclusive pop-ups. Let me know if you want recommendations for places to grab a coffee.</p>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <h3 class="entry-title">Content Creation</h3>
-                                <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContent" aria-expanded="false" aria-controls="collapseContent"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                            </div>
-                            <div class="collapse" id="collapseContent">
-                                <p class="py-2">When I have extra time, I create content on YouTube and Twitch. I like to stream and upload my gaming videos.</p>
-                                <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                                    <li><a class="twitch-button button-outline" href="https://www.twitch.tv/notleowang" target="_blank" rel="noopener">Twitch</a></li>
-                                    <li><a class="youtube-button button-outline" href="https://www.youtube.com/channel/UCRfvwifW3TthUnQwS53ruWQ" target="_blank" rel="noopener">YouTube</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <h3 class="entry-title">Photography</h3>
-                                <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePhotography" aria-expanded="false" aria-controls="collapsePhotography"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                            </div>
-                            <div class="collapse" id="collapsePhotography">
-                                <p class="py-2">I like to take photos when I travel, particularly street photography and portraits. I share my photos and the thought process behind certain compositions on Instagram.</p>
-                                <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                                    <li><a class="instagram-button button-outline" href="https://www.instagram.com/leo_dcim" target="_blank" rel="noopener">Instagram</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                        <div>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <h3 class="entry-title">Anime</h3>
-                                <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAnime" aria-expanded="false" aria-controls="collapseAnime"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                            </div>
-                            <div class="collapse" id="collapseAnime">
-                                <p class="py-2">A lot of my free time is spent watching Japanese animation. My childhood was built heavily on anime, and today I still watch it and track, score, and review what I watch. My full watch history is on AniList for those interested.</p>
-                                <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
-                                    <li><a class="anilist-button button-outline" href="https://anilist.co/user/notleowang/" target="_blank" rel="noopener">AniList</a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </section>
-
-                <div class="col-12"><hr class="m-0"></div>
-
-                <section class="col-12 fs-7 font-jetbrains-mono" aria-labelledby="stack-title">
-                    <h2 id="stack-title" class="stack-title">STACK</h2>
-                    <ul class="stack-list">
-                        <li>PYTHON</li>
-                        <li>C++</li>
-                        <li>JAVA</li>
-                        <li>JAVASCRIPT</li>
-                        <li>TYPESCRIPT</li>
-                        <li>SQL</li>
-                        <li>GRAPHQL</li>
-                        <li>MATLAB</li>
-                        <li>GIT</li>
-                        <li>DOCKER</li>
-                        <li>VITE</li>
-                        <li>TAILWIND</li>
-                        <li>HTML/CSS</li>
-                        <li>SASS</li>
-                        <li>LATEX</li>
-                    </ul>
-                </section>
-
-                <footer class="col-12">
-                    <p class="pb-4">Get in touch.</p>
-                    <a class="contact-email h4 text-secondary-colour" href="mailto:leowangmessages@gmail.com">leowangmessages@gmail.com</a>
-                </footer>
+---
+layout: default
+title: Leo Wang | Software Engineer
+---
+<main class="container">
+    <div class="row gy-5">
+        <header class="col-12">
+            <h1 class="text-secondary-colour">Leo Wang<br><span class="text-primary-colour">Software Engineer</span></h1>
+            <div class="intro text-muted-colour">
+                <p>Based in Vancouver, BC.</p>
+                <p>BSc. Computer Science.</p>
             </div>
-        </main>
+        </header>
 
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    </body>
-</html>
+        <nav class="col-12" aria-label="External links">
+            <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                <li><a class="link-button button-outline" href="https://www.github.com/notleowang" target="_blank" rel="noopener">Github</a></li>
+                <li><a class="link-button button-outline" href="https://www.linkedin.com/in/notleowang" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a class="link-button button-outline" href="/Resume.pdf" download>Resume</a></li>
+            </ul>
+        </nav>
+
+        <!-- About section hidden while it is rewritten; remove "hidden" to show it again. -->
+        <section class="col-12" aria-labelledby="about-title" hidden>
+            <h2 id="about-title" class="section-title">About.</h2>
+            <div class="prose">
+                <p>
+                    I work mostly on the backend. I like hard problems, and I like learning new tools to solve them.
+                    The work I enjoy most is the kind that makes me pick up something I haven't used before.
+                </p>
+            </div>
+        </section>
+
+        <section class="col-12" aria-labelledby="education-title">
+            <h2 id="education-title" class="section-title">Education.</h2>
+            <div class="entry-header">
+                <h3 class="entry-title">Bachelor of Science, Computer Science</h3>
+                <p class="entry-date font-jetbrains-mono fs-7">04/2024</p>
+                <a class="entry-org" href="https://www.ubc.ca/" target="_blank" rel="noopener">University of British Columbia</a>
+            </div>
+            <p>Vancouver, BC</p>
+        </section>
+
+        <section class="col-12" aria-labelledby="experience-title">
+            <h2 id="experience-title" class="section-title">Experience.</h2>
+
+            <article class="entry">
+                <div class="entry-header">
+                    <h3 class="entry-title">Software Engineer</h3>
+                    <p class="entry-date font-jetbrains-mono fs-7">10/2026 - PRESENT</p>
+                    <a class="entry-org" href="https://www.improving.com/" target="_blank" rel="noopener">Improving</a>
+                    <p class="entry-client text-muted-colour">Contracted to Amazon Web Services</p>
+                </div>
+                <ul class="tags">
+                    <li class="tag">AWS</li>
+                </ul>
+            </article>
+            <hr>
+
+            <article class="entry">
+                <div class="entry-header">
+                    <h3 class="entry-title">Software Engineer</h3>
+                    <p class="entry-date font-jetbrains-mono fs-7">06/2023 - 09/2023</p>
+                    <a class="entry-org" href="https://www.voronoihealthanalytics.com/" target="_blank" rel="noopener">Voronoi Health Analytics</a>
+                </div>
+                <ul class="tags">
+                    <li class="tag">backend</li>
+                    <li class="tag">MATLAB</li>
+                    <li class="tag">C++</li>
+                    <li class="tag">databases</li>
+                    <li class="tag">database encryption</li>
+                    <li class="tag">SQL</li>
+                    <li class="tag">Docker</li>
+                </ul>
+            </article>
+            <hr>
+            <article class="entry">
+                <div class="entry-header">
+                    <h3 class="entry-title">Software Engineer Intern</h3>
+                    <p class="entry-date font-jetbrains-mono fs-7">01/2022 - 08/2022</p>
+                    <a class="entry-org" href="https://www.voronoihealthanalytics.com/" target="_blank" rel="noopener">Voronoi Health Analytics</a>
+                </div>
+                <ul class="tags">
+                    <li class="tag">backend</li>
+                    <li class="tag">Python</li>
+                    <li class="tag">MATLAB</li>
+                    <li class="tag">C++</li>
+                    <li class="tag">HTML/CSS</li>
+                    <li class="tag">JavaScript</li>
+                    <li class="tag">multi-threading</li>
+                    <li class="tag">pandas</li>
+                </ul>
+            </article>
+            <hr>
+        </section>
+
+        <section class="project-section col-12" aria-labelledby="projects-title">
+            <h2 id="projects-title" class="section-title">Projects.</h2>
+
+            <article>
+                <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAniMatch" aria-expanded="false" aria-controls="collapseAniMatch">
+                    <span class="fw-medium">AniMatch</span>
+                    <span class="font-jetbrains-mono fs-7">PRESENT</span>
+                </button>
+                <div class="collapse" id="collapseAniMatch">
+                    <div class="project-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p>Anime Recommendation Website</p>
+                            <a href="https://github.com/notleowang/AniMatch" target="_blank" rel="noopener" aria-label="AniMatch on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
+                        </div>
+                        <p>A service that recommends anime titles based on similar show features using a neural network.</p>
+                        <ul class="tags">
+                            <li class="tag">Python</li>
+                            <li class="tag">PyTorch</li>
+                            <li class="tag">neural networks</li>
+                            <li class="tag">machine learning</li>
+                            <li class="tag">OAuth</li>
+                            <li class="tag">GraphQL</li>
+                            <li class="tag">Vue</li>
+                            <li class="tag">JavaScript</li>
+                            <li class="tag">API</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <hr>
+            <article>
+                <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoffee" aria-expanded="false" aria-controls="collapseCoffee">
+                    <span class="fw-medium">leo_drinks_coffee</span>
+                    <span class="font-jetbrains-mono fs-7">MAINTAINING</span>
+                </button>
+                <div class="collapse" id="collapseCoffee">
+                    <div class="project-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p>Journal</p>
+                            <div class="d-flex gap-2 align-items-center">
+                                <a href="https://leo-drinks-coffee.vercel.app/" target="_blank" rel="noopener" aria-label="leo_drinks_coffee website"><img src="images/website.svg" class="icon" alt="" width="24" height="24"></a>
+                                <a href="https://github.com/notleowang/leo-drinks-coffee" target="_blank" rel="noopener" aria-label="leo_drinks_coffee on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
+                            </div>
+                        </div>
+                        <p>A personal journal where I review espresso drinks from different coffee shops. Currently a work in progress.</p>
+                        <ul class="tags">
+                            <li class="tag">React</li>
+                            <li class="tag">Next.js</li>
+                            <li class="tag">TypeScript</li>
+                            <li class="tag">Vercel</li>
+                            <li class="tag">Supabase</li>
+                            <li class="tag">Postgres</li>
+                            <li class="tag">HTML/CSS</li>
+                            <li class="tag">API</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <hr>
+            <article>
+                <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAria" aria-expanded="false" aria-controls="collapseAria">
+                    <span class="fw-medium">Aria</span>
+                    <span class="font-jetbrains-mono fs-7">01/2023 - 12/2023</span>
+                </button>
+                <div class="collapse" id="collapseAria">
+                    <div class="project-body">
+                        <div class="d-flex justify-content-between align-items-center">
+                            <p>Video Game</p>
+                            <a href="https://github.com/notleowang/Aria" target="_blank" rel="noopener" aria-label="Aria on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
+                        </div>
+                        <p>A story-rich 2D dungeon crawler built by me and four teammates for a university course.</p>
+                        <ul class="tags">
+                            <li class="tag">C++</li>
+                            <li class="tag">ImGui</li>
+                            <li class="tag">UI/UX</li>
+                            <li class="tag">entity component system</li>
+                            <li class="tag">OpenGL</li>
+                            <li class="tag">SDL2</li>
+                            <li class="tag">game development</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+            <hr>
+        </section>
+
+        <section class="col-12" aria-labelledby="hobbies-title">
+            <h2 id="hobbies-title" class="section-title">Hobbies!</h2>
+            <div class="d-flex flex-column row-gap-3">
+                <div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h3 class="entry-title">Ultimate Frisbee</h3>
+                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUltimate" aria-expanded="false" aria-controls="collapseUltimate"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
+                    </div>
+                    <div class="collapse" id="collapseUltimate">
+                        <p class="pt-2">I played competitive ultimate frisbee in my senior years of high school and later competed nationally on an adult men's team representing British Columbia.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h3 class="entry-title">Espresso</h3>
+                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEspresso" aria-expanded="false" aria-controls="collapseEspresso"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
+                    </div>
+                    <div class="collapse" id="collapseEspresso">
+                        <p class="pt-2">I enjoy the chemistry and art of espresso. I'm a home barista and have hosted exclusive pop-ups. Let me know if you want recommendations for places to grab a coffee.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h3 class="entry-title">Content Creation</h3>
+                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContent" aria-expanded="false" aria-controls="collapseContent"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
+                    </div>
+                    <div class="collapse" id="collapseContent">
+                        <p class="py-2">When I have extra time, I create content on YouTube and Twitch. I like to stream and upload my gaming videos.</p>
+                        <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                            <li><a class="twitch-button button-outline" href="https://www.twitch.tv/notleowang" target="_blank" rel="noopener">Twitch</a></li>
+                            <li><a class="youtube-button button-outline" href="https://www.youtube.com/channel/UCRfvwifW3TthUnQwS53ruWQ" target="_blank" rel="noopener">YouTube</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h3 class="entry-title">Photography</h3>
+                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePhotography" aria-expanded="false" aria-controls="collapsePhotography"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
+                    </div>
+                    <div class="collapse" id="collapsePhotography">
+                        <p class="py-2">I like to take photos when I travel, particularly street photography and portraits. I share my photos and the thought process behind certain compositions on Instagram.</p>
+                        <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                            <li><a class="instagram-button button-outline" href="https://www.instagram.com/leo_dcim" target="_blank" rel="noopener">Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h3 class="entry-title">Anime</h3>
+                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAnime" aria-expanded="false" aria-controls="collapseAnime"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
+                    </div>
+                    <div class="collapse" id="collapseAnime">
+                        <p class="py-2">A lot of my free time is spent watching Japanese animation. My childhood was built heavily on anime, and today I still watch it and track, score, and review what I watch. My full watch history is on AniList for those interested.</p>
+                        <ul class="link-list text-uppercase fs-7 font-jetbrains-mono">
+                            <li><a class="anilist-button button-outline" href="https://anilist.co/user/notleowang/" target="_blank" rel="noopener">AniList</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="col-12"><hr class="m-0"></div>
+
+        <section class="col-12 fs-7 font-jetbrains-mono" aria-labelledby="stack-title">
+            <h2 id="stack-title" class="stack-title">STACK</h2>
+            <ul class="stack-list">
+                <li>PYTHON</li>
+                <li>C++</li>
+                <li>JAVA</li>
+                <li>JAVASCRIPT</li>
+                <li>TYPESCRIPT</li>
+                <li>SQL</li>
+                <li>GRAPHQL</li>
+                <li>MATLAB</li>
+                <li>GIT</li>
+                <li>DOCKER</li>
+                <li>VITE</li>
+                <li>TAILWIND</li>
+                <li>HTML/CSS</li>
+                <li>SASS</li>
+                <li>LATEX</li>
+            </ul>
+        </section>
+
+        <footer class="col-12">
+            <p class="pb-4">Get in touch.</p>
+            <a class="contact-email h4 text-secondary-colour" href="mailto:leowangmessages@gmail.com">leowangmessages@gmail.com</a>
+        </footer>
+    </div>
+</main>
