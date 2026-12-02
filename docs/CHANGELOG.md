@@ -18,6 +18,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Hid the About section while it is rewritten.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
+- Browser tab titles use a centre dot (·) separator; Home tab title is now just "Leo Wang".
 - Merged duplicate desktop/mobile markup into a single responsive layout.
 - Project and hobby toggles are now keyboard-accessible buttons.
 - Trimmed font weights loaded from Google Fonts.
