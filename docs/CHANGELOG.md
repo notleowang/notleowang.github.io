@@ -23,6 +23,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Trimmed font weights loaded from Google Fonts.
 
 ### Fixed
+- Pages no longer shift sideways when switching between long and short pages (reserved scrollbar space).
 - Typos and broken `target="_blanks"` link attributes.
 
 ## 09-08-2025

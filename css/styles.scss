@@ -59,6 +59,12 @@ $transition: all 0.2s ease-in;
     text-align: inherit;
 }
 
+// Reserve scrollbar space on every page so the layout doesn't shift
+// between long pages (Home) and short ones (Writing).
+html {
+    scrollbar-gutter: stable;
+}
+
 body {
     font-family: "Fira Sans", sans-serif;
     font-size: $fs-base;
