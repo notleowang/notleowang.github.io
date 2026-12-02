@@ -1,7 +1,7 @@
 ---
 title: leo_drinks_coffee
 type: Journal
-dates: MAINTAINING
+dates: 2024—
 order: 2
 summary: A personal journal where I review espresso drinks from different coffee shops.
 website: https://leo-drinks-coffee.vercel.app/

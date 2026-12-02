@@ -40,6 +40,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Added a "How I work" Writing post (placeholder) and linked it from the About page; links inside About paragraphs are underlined.
 - Writing list puts the date first, then the title in regular weight, both left-aligned; no divider lines.
 - Clearer underlines on text links (grey, turning accent-coloured on hover), shared by About, Writing, and posts.
+- Dates use an em dash: spaced in ranges (06/2023 — 09/2023), and unspaced after the start date for ongoing items (2024—) instead of PRESENT/MAINTAINING.
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."

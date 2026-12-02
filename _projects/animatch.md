@@ -1,7 +1,7 @@
 ---
 title: AniMatch
 type: Anime Recommendation Website
-dates: PRESENT
+dates: 2024—
 order: 1
 summary: A service that recommends anime titles based on similar show features using a neural network.
 github: https://github.com/notleowang/AniMatch

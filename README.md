@@ -26,7 +26,7 @@ Each project is a Markdown file in `_projects/` and gets its own page at `/proje
 ---
 title: Project name
 type: Short label, e.g. Video Game
-dates: 2022 – 2023           # years only; or PRESENT / MAINTAINING
+dates: 2022 — 2023           # years only; spaced em dash for ranges, unspaced for ongoing (e.g. 2024—)
 order: 4
 summary: One-line description shown on Home.
 github: https://github.com/...   # optional
