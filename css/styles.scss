@@ -222,6 +222,13 @@ hr {
     margin-top: $space-6;
 }
 
+// Links inside paragraphs need an underline, since they share the text colour
+.prose a {
+    text-decoration: underline;
+    text-decoration-color: $ui-strong;
+    text-underline-offset: 0.2em;
+}
+
 // Link rows (header links, hobby links)
 .link-list {
     display: flex;

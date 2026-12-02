@@ -126,6 +126,12 @@ hr {
   margin-top: 1.5rem;
 }
 
+.prose a {
+  text-decoration: underline;
+  text-decoration-color: var(--ui-strong);
+  text-underline-offset: 0.2em;
+}
+
 .link-list {
   display: flex;
   flex-wrap: wrap;
