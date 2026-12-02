@@ -119,6 +119,22 @@ $transition: all 0.2s ease-in;
     }
 }
 
+// Underlined text links (About paragraphs, Writing list, post bodies).
+// Grey underline that's clearly visible in both themes, turning accent-coloured on hover.
+@mixin text-link {
+    text-decoration: underline;
+    text-decoration-color: $tx-faint;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition: $transition;
+
+    &:hover,
+    &:focus-visible {
+        color: $accent;
+        text-decoration-color: currentColor;
+    }
+}
+
 @mixin button-reset {
     background: none;
     border: 0;
@@ -224,9 +240,7 @@ hr {
 
 // Links inside paragraphs need an underline, since they share the text colour
 .prose a {
-    text-decoration: underline;
-    text-decoration-color: $ui-strong;
-    text-underline-offset: 0.2em;
+    @include text-link;
 }
 
 // Link rows (header links, hobby links)
@@ -351,9 +365,7 @@ hr {
 
 .post-link {
     font-weight: $fw-light;      // body weight, not bold
-    text-decoration: underline;
-    text-decoration-color: $ui-strong;
-    text-underline-offset: 0.2em;
+    @include text-link;
 }
 
 .post-header {
@@ -377,9 +389,7 @@ hr {
     }
 
     a {
-        text-decoration: underline;
-        text-decoration-color: $ui-strong;
-        text-underline-offset: 0.2em;
+        @include text-link;
     }
 
     code {

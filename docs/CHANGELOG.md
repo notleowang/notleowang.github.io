@@ -39,6 +39,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Added a short greeting under the About heading.
 - Added a "How I work" Writing post (placeholder) and linked it from the About page; links inside About paragraphs are underlined.
 - Writing list puts the date first, then the title in regular weight, both left-aligned; no divider lines.
+- Clearer underlines on text links (grey, turning accent-coloured on hover), shared by About, Writing, and posts.
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
