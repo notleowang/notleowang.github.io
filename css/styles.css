@@ -320,6 +320,7 @@ hr {
 
 .entry-date {
   grid-area: date;
+  color: var(--tx-muted);
 }
 
 .entry-org {
@@ -333,6 +334,10 @@ hr {
 
 .entry-meta {
   grid-area: meta;
+}
+
+.entry-client,
+.entry-meta {
   font-size: 0.875rem;
   margin-top: 0.25rem;
 }

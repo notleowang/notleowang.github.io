@@ -27,6 +27,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Education and Experience use a two-column layout on desktop: dates on the left, details on the right.
 - Added a "How I work" section to the About page (placeholder for now).
 - Moved the GitHub/LinkedIn/Resume buttons closer to the header, matching the name-to-intro spacing.
+- Entry dates are muted, and the client line uses the same small detail style as the location line.
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."

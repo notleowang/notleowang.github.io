@@ -397,10 +397,17 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 }
 
 .entry-title { grid-area: title; }
-.entry-date { grid-area: date; }
+.entry-date { grid-area: date; color: $tx-muted; }   // muted so the titles lead
 .entry-org { grid-area: org; justify-self: start; }
 .entry-client { grid-area: client; }
-.entry-meta { grid-area: meta; font-size: $fs-sm; margin-top: $space-1; }
+.entry-meta { grid-area: meta; }
+
+// Client and location are both small detail lines under the company
+.entry-client,
+.entry-meta {
+    font-size: $fs-sm;
+    margin-top: $space-1;
+}
 .entry > .tags { grid-area: tags; margin-top: $space-2; }
 
 // Tags
