@@ -15,7 +15,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Switched colour scheme to the Flexoki dark palette with a magenta accent.
 - Replaced bracketed text links and expand toggles with outlined buttons.
 - Removed "Open for work" and job-search wording; tightened About copy.
-- Hid the About section while it is rewritten.
+- Moved Hobbies to a new About page (linked in the navbar) and removed the hidden About draft from Home.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
 - Browser tab titles use a centre dot (·) separator; Home tab title is now just "Leo Wang".
