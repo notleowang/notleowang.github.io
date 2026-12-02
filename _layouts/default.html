@@ -67,6 +67,14 @@
                     apply(theme);
                 });
 
+                // Keep "N months" current for ongoing roles (see _includes/duration.html).
+                var now = new Date();
+                document.querySelectorAll(".entry-duration[data-start]").forEach(function (el) {
+                    var parts = el.getAttribute("data-start").split("-");
+                    var months = (now.getFullYear() - Number(parts[0])) * 12 + (now.getMonth() + 1) - Number(parts[1]) + 1;
+                    el.textContent = months + (months === 1 ? " month" : " months");
+                });
+
                 // Follow system changes until the visitor picks a theme themselves.
                 if (window.matchMedia) {
                     window.matchMedia("(prefers-color-scheme: light)").addEventListener("change", function (e) {

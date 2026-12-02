@@ -396,11 +396,11 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
     grid-template-columns: $date-column 1fr;
     column-gap: $space-6;
     grid-template-areas:
-        "date title"
-        ".    org"
-        ".    client"
-        ".    meta"
-        ".    tags";
+        "date     title"
+        "duration org"
+        ".        client"
+        ".        meta"
+        ".        tags";
     align-items: baseline;
 }
 
@@ -415,6 +415,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 }
 
 .entry-title { grid-area: title; }
+.entry-duration { grid-area: duration; color: $tx-faint; font-weight: $fw-regular; }
 .entry-date { grid-area: date; color: $tx-muted; font-weight: $fw-regular; }   // muted so the titles lead
 .entry-org { grid-area: org; justify-self: start; }
 .entry-client { grid-area: client; }
@@ -594,6 +595,7 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
         grid-template-columns: 1fr;
         grid-template-areas:
             "date"
+            "duration"
             "title"
             "org"
             "client"
@@ -601,7 +603,9 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
             "tags";
     }
 
-    .entry-date {
+    // Space below the date block (the duration, when there is one) before the title
+    .entry-date:not(:has(+ .entry-duration)),
+    .entry-duration {
         margin-bottom: $space-1;
     }
 

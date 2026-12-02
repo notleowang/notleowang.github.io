@@ -314,7 +314,7 @@ hr {
   display: grid;
   grid-template-columns: 9.5rem 1fr;
   column-gap: 1.5rem;
-  grid-template-areas: "date title" ".    org" ".    client" ".    meta" ".    tags";
+  grid-template-areas: "date     title" "duration org" ".        client" ".        meta" ".        tags";
   align-items: baseline;
 }
 
@@ -328,6 +328,12 @@ hr {
 
 .entry-title {
   grid-area: title;
+}
+
+.entry-duration {
+  grid-area: duration;
+  color: var(--tx-faint);
+  font-weight: 400;
 }
 
 .entry-date {
@@ -535,9 +541,10 @@ hr {
   }
   .entry {
     grid-template-columns: 1fr;
-    grid-template-areas: "date" "title" "org" "client" "meta" "tags";
+    grid-template-areas: "date" "duration" "title" "org" "client" "meta" "tags";
   }
-  .entry-date {
+  .entry-date:not(:has(+ .entry-duration)),
+  .entry-duration {
     margin-bottom: 0.25rem;
   }
   .contact-email {

@@ -1,0 +1,9 @@
+{%- comment -%}
+  Months in an ongoing role, counting the start month and the current month (LinkedIn style).
+  Usage: {% include duration.html year=2026 month=10 %}
+  Computed when the site is built, then refreshed in the browser by the script in _layouts/default.html.
+{%- endcomment -%}
+{%- assign now_y = site.time | date: "%Y" | plus: 0 -%}
+{%- assign now_m = site.time | date: "%-m" | plus: 0 -%}
+{%- assign months = now_y | minus: include.year | times: 12 | plus: now_m | minus: include.month | plus: 1 -%}
+<p class="entry-duration font-jetbrains-mono text-xs" data-start="{{ include.year }}-{{ include.month }}">{{ months }} month{% if months != 1 %}s{% endif %}</p>
