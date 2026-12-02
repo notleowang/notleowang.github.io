@@ -295,20 +295,19 @@ hr {
 }
 
 .entry {
-  display: flex;
-  flex-direction: column;
-  row-gap: 0.5rem;
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  column-gap: 1.5rem;
+  grid-template-areas: "date title" ".    org" ".    client" ".    meta" ".    tags";
+  align-items: baseline;
+}
+
+.entry-header {
+  display: contents;
 }
 
 .entry + .entry {
   margin-top: 2rem;
-}
-
-.entry-header {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  grid-template-areas: "title  date" "org    org" "client client" "meta   meta";
-  align-items: center;
 }
 
 .entry-title {
@@ -332,6 +331,11 @@ hr {
   grid-area: meta;
   font-size: 0.875rem;
   margin-top: 0.25rem;
+}
+
+.entry > .tags {
+  grid-area: tags;
+  margin-top: 0.5rem;
 }
 
 .tags {
@@ -477,9 +481,9 @@ hr {
 }
 
 @media (max-width: 485px) {
-  .entry-header {
+  .entry {
     grid-template-columns: 1fr;
-    grid-template-areas: "date" "title" "org" "client" "meta";
+    grid-template-areas: "date" "title" "org" "client" "meta" "tags";
   }
   .entry-date {
     margin-bottom: 0.25rem;

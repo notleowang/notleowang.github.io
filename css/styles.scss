@@ -364,11 +364,26 @@ hr {
     }
 }
 
-// Experience entries
+// Education and Experience entries: two columns on desktop, dates in a fixed-width
+// left column (like stephango.com/projects), everything else stacked on the right.
+$date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
+
 .entry {
-    display: flex;
-    flex-direction: column;
-    row-gap: $space-2;
+    display: grid;
+    grid-template-columns: $date-column 1fr;
+    column-gap: $space-6;
+    grid-template-areas:
+        "date title"
+        ".    org"
+        ".    client"
+        ".    meta"
+        ".    tags";
+    align-items: baseline;
+}
+
+// The header wrapper doesn't create its own box, so its children join the grid above
+.entry-header {
+    display: contents;
 }
 
 // Whitespace, not divider lines, separates consecutive entries
@@ -376,22 +391,12 @@ hr {
     margin-top: $space-8;
 }
 
-.entry-header {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    grid-template-areas:
-        "title  date"
-        "org    org"
-        "client client"
-        "meta   meta";
-    align-items: center;
-}
-
 .entry-title { grid-area: title; }
 .entry-date { grid-area: date; }
 .entry-org { grid-area: org; justify-self: start; }
 .entry-client { grid-area: client; }
 .entry-meta { grid-area: meta; font-size: $fs-sm; margin-top: $space-1; }
+.entry > .tags { grid-area: tags; margin-top: $space-2; }
 
 // Tags
 .tags {
@@ -521,15 +526,16 @@ hr {
 }
 
 @media (max-width: $mobile-breakpoint) {
-    // On phones the date moves above the title, left-aligned
-    .entry-header {
+    // On phones there's no room for two columns, so the date sits above the title
+    .entry {
         grid-template-columns: 1fr;
         grid-template-areas:
             "date"
             "title"
             "org"
             "client"
-            "meta";
+            "meta"
+            "tags";
     }
 
     .entry-date {
