@@ -357,6 +357,11 @@ hr {
     row-gap: 0.5rem;
 }
 
+// Whitespace, not divider lines, separates consecutive entries
+.entry + .entry {
+    margin-top: 2.5rem;
+}
+
 .entry-header {
     display: grid;
     grid-template-columns: 1fr auto;

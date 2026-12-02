@@ -297,6 +297,10 @@ hr {
   row-gap: 0.5rem;
 }
 
+.entry + .entry {
+  margin-top: 2.5rem;
+}
+
 .entry-header {
   display: grid;
   grid-template-columns: 1fr auto;
