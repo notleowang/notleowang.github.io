@@ -404,35 +404,47 @@ hr {
   padding-top: 0.5rem;
 }
 
-.project-section hr {
-  margin: 0;
+.project-index .entry {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--ui);
 }
 
-.project-toggle {
-  background: none;
-  border: 0;
-  padding: 0;
-  color: inherit;
-  font: inherit;
-  text-align: inherit;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  width: calc(100% + 2 * 1rem);
-  margin: 0 -1rem;
-  padding: 0.5rem 1rem;
-  border-radius: 0.5rem;
+.project-index .entry:first-child {
+  padding-top: 0;
+}
+
+.project-index .entry + .entry {
+  margin-top: 0;
+}
+
+.entry-title a {
   transition: all 0.2s ease-in;
 }
-.project-toggle:hover, .project-toggle:focus-visible, .project-toggle[aria-expanded=true] {
-  background-color: var(--ui);
+.entry-title a:hover, .entry-title a:focus-visible {
+  color: var(--accent);
 }
 
-.project-body {
-  display: flex;
-  flex-direction: column;
-  row-gap: 0.5rem;
-  padding: 0.5rem 0 1.5rem;
+.back-link {
+  margin-bottom: 1.5rem;
+}
+.back-link a {
+  color: var(--tx-muted);
+  transition: all 0.2s ease-in;
+}
+.back-link a:hover, .back-link a:focus-visible {
+  color: var(--accent);
+}
+
+.project-page-meta {
+  font-weight: 400;
+}
+
+.project-page-links {
+  margin-top: 1rem;
+}
+
+.project-page-tags {
+  margin-top: 2rem;
 }
 
 .icon {

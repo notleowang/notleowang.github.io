@@ -90,90 +90,21 @@ title: Leo Wang
             </article>
         </section>
 
-        <section class="project-section col-12" aria-labelledby="projects-title">
+        <section class="col-12" aria-labelledby="projects-title">
             <h2 id="projects-title" class="section-title">Projects.</h2>
-
-            <article>
-                <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAniMatch" aria-expanded="false" aria-controls="collapseAniMatch">
-                    <span class="fw-medium">AniMatch</span>
-                    <span class="font-jetbrains-mono text-sm">PRESENT</span>
-                </button>
-                <div class="collapse" id="collapseAniMatch">
-                    <div class="project-body">
-                        <div class="d-flex justify-content-between align-items-center">
-                            <p>Anime Recommendation Website</p>
-                            <a href="https://github.com/notleowang/AniMatch" target="_blank" rel="noopener" aria-label="AniMatch on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
-                        </div>
-                        <p>A service that recommends anime titles based on similar show features using a neural network.</p>
-                        <ul class="tags">
-                            <li class="tag">Python</li>
-                            <li class="tag">PyTorch</li>
-                            <li class="tag">neural networks</li>
-                            <li class="tag">machine learning</li>
-                            <li class="tag">OAuth</li>
-                            <li class="tag">GraphQL</li>
-                            <li class="tag">Vue</li>
-                            <li class="tag">JavaScript</li>
-                            <li class="tag">API</li>
-                        </ul>
+            <!-- Generated from the files in _projects/ (sorted by "order"). Each name links to its own page. -->
+            <div class="project-index">
+                {%- assign projects = site.projects | sort: "order" %}
+                {%- for project in projects %}
+                <div class="entry">
+                    <div class="entry-header">
+                        <p class="entry-date font-jetbrains-mono text-sm">{{ project.dates | escape }}</p>
+                        <h3 class="entry-title"><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+                        <p class="entry-meta text-muted-colour">{{ project.summary | escape }}</p>
                     </div>
                 </div>
-            </article>
-            <hr>
-            <article>
-                <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCoffee" aria-expanded="false" aria-controls="collapseCoffee">
-                    <span class="fw-medium">leo_drinks_coffee</span>
-                    <span class="font-jetbrains-mono text-sm">MAINTAINING</span>
-                </button>
-                <div class="collapse" id="collapseCoffee">
-                    <div class="project-body">
-                        <div class="d-flex justify-content-between align-items-center">
-                            <p>Journal</p>
-                            <div class="icon-links">
-                                <a href="https://leo-drinks-coffee.vercel.app/" target="_blank" rel="noopener" aria-label="leo_drinks_coffee website"><img src="images/website.svg" class="icon" alt="" width="24" height="24"></a>
-                                <a href="https://github.com/notleowang/leo-drinks-coffee" target="_blank" rel="noopener" aria-label="leo_drinks_coffee on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
-                            </div>
-                        </div>
-                        <p>A personal journal where I review espresso drinks from different coffee shops. Currently a work in progress.</p>
-                        <ul class="tags">
-                            <li class="tag">React</li>
-                            <li class="tag">Next.js</li>
-                            <li class="tag">TypeScript</li>
-                            <li class="tag">Vercel</li>
-                            <li class="tag">Supabase</li>
-                            <li class="tag">Postgres</li>
-                            <li class="tag">HTML/CSS</li>
-                            <li class="tag">API</li>
-                        </ul>
-                    </div>
-                </div>
-            </article>
-            <hr>
-            <article>
-                <button class="project-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAria" aria-expanded="false" aria-controls="collapseAria">
-                    <span class="fw-medium">Aria</span>
-                    <span class="font-jetbrains-mono text-sm">01/2023 – 12/2023</span>
-                </button>
-                <div class="collapse" id="collapseAria">
-                    <div class="project-body">
-                        <div class="d-flex justify-content-between align-items-center">
-                            <p>Video Game</p>
-                            <a href="https://github.com/notleowang/Aria" target="_blank" rel="noopener" aria-label="Aria on GitHub"><img src="images/github-icon.svg" class="icon" alt="" width="20" height="20"></a>
-                        </div>
-                        <p>A story-rich 2D dungeon crawler built by me and four teammates for a university course.</p>
-                        <ul class="tags">
-                            <li class="tag">C++</li>
-                            <li class="tag">ImGui</li>
-                            <li class="tag">UI/UX</li>
-                            <li class="tag">entity component system</li>
-                            <li class="tag">OpenGL</li>
-                            <li class="tag">SDL2</li>
-                            <li class="tag">game development</li>
-                        </ul>
-                    </div>
-                </div>
-            </article>
-            <hr>
+                {%- endfor %}
+            </div>
         </section>
 
         <section class="col-12 text-sm font-jetbrains-mono" aria-labelledby="stack-title">

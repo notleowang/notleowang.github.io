@@ -6,6 +6,19 @@ url: https://notleowang.github.io
 # Blog posts go in _posts/YYYY-MM-DD-title.md and are listed on /writing/.
 permalink: /writing/:year/:month/:day/:title/
 
+# Projects: one Markdown file per project in _projects/, each with its own page at /projects/<file-name>/.
+# They're also listed on Home, sorted by the "order" field.
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+
+defaults:
+  - scope:
+      type: projects
+    values:
+      layout: project
+
 # Repo files that aren't part of the site.
 exclude:
   - README.md

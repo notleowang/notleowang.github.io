@@ -32,6 +32,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Smaller outlined buttons (12px), matching the Expand toggles.
 - Five-size type scale (40/28/18/14/12px); intro lines now match body text, and page titles no longer rely on Bootstrap's heading sizes.
 - Hid the intro lines under the header name (commented out for now).
+- Projects are a compact list on Home, separated by thin rules; each links to its own page (built from `_projects/`).
 - Added tags to the Improving role.
 - Consolidated font sizes into a rem-based type scale; enlarged hobby text and contact email.
 - Shortened the contact line to "Get in touch."
