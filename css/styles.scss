@@ -335,17 +335,25 @@ hr {
     padding: 0;
 }
 
+// Writing list: date then title, both left-aligned (like stephango.com/writing)
 .post-item {
     display: flex;
-    justify-content: space-between;
     align-items: baseline;
     gap: $space-4;
-    padding: $space-2 0;
-    border-bottom: 1px solid $ui;
+    padding: $space-1 0;
+}
+
+.post-date {
+    flex-shrink: 0;
+    color: $tx-muted;
+    white-space: nowrap;
 }
 
 .post-link {
-    font-weight: $fw-medium;
+    font-weight: $fw-light;      // body weight, not bold
+    text-decoration: underline;
+    text-decoration-color: $ui-strong;
+    text-underline-offset: 0.2em;
 }
 
 .post-header {

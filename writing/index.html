@@ -14,8 +14,8 @@ description: Writing by Leo Wang.
             <ul class="post-list">
                 {% for post in site.posts %}
                 <li class="post-item">
+                    <time class="post-date font-jetbrains-mono text-sm" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
                     <a class="post-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
-                    <time class="font-jetbrains-mono text-sm text-muted-colour" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%m/%Y" }}</time>
                 </li>
                 {% endfor %}
             </ul>
