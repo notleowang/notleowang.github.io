@@ -10,4 +10,4 @@ contributions:
   - description: Corrected the manual installation instructions in the README
     url: https://github.com/Comfy-Themes/Spicetify/pull/243
 ---
-Comfy is a theme for the Spotify desktop app, installed through [Spicetify](https://spicetify.app/), a command-line tool for customizing Spotify.
+Comfy is a theme for the Spotify desktop app, installed through [Spicetify](https://spicetify.app/){:target="_blank" rel="noopener"}, a command-line tool for customizing Spotify.

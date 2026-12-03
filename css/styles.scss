@@ -180,6 +180,32 @@ a {
     @include hover-colour($accent);
 }
 
+// External links open in a new tab; mark them with an arrow, announced to screen readers.
+// The arrow is an SVG (like stephango.com) rather than the ↗ character, so it's the same size
+// and position in every font: 0.7em tall and sitting on the baseline, so its top lines up
+// with capital letters in both body text and the uppercase monospace buttons.
+$external-arrow: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke-width='2.5' stroke='black'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25'/%3E%3C/svg%3E";
+
+a[target="_blank"]::after {
+    content: "";
+    content: "" / " (opens in a new tab)";
+    display: inline-block;
+    width: 0.7em;
+    height: 0.7em;
+    margin-left: 0.25em;
+    background-color: currentColor;
+    -webkit-mask: url($external-arrow) center / contain no-repeat;
+    mask: url($external-arrow) center / contain no-repeat;
+    opacity: 0.6;
+}
+
+// Button labels are small uppercase text, so the arrow is a little larger there to match the capitals
+.button-outline[target="_blank"]::after {
+    width: 0.85em;
+    height: 0.85em;
+    margin-left: 0.3em;
+}
+
 :focus-visible {
     outline: 2px solid $accent;
     outline-offset: 2px;
@@ -495,7 +521,11 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
 .entry-title { grid-area: title; }
 .entry-duration { grid-area: duration; color: $tx-faint; font-weight: $fw-regular; }
 .entry-date { grid-area: date; color: $tx-muted; font-weight: $fw-regular; }   // muted so the titles lead
-.entry-org { grid-area: org; justify-self: start; }
+.entry-org {
+    grid-area: org;
+    justify-self: start;
+    @include text-link;
+}
 .entry-client { grid-area: client; }
 .entry-meta { grid-area: meta; }
 
@@ -734,7 +764,7 @@ $graph-line: 2px;
 }
 
 .entry-title a {
-    @include hover-colour($accent);
+    @include text-link;
 }
 
 .back-link {

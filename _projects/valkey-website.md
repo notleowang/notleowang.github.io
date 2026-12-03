@@ -31,7 +31,7 @@ targets:
       - description: Fixed a duplicate close button in the search modal on mobile
         url: https://github.com/danielfrankcom/valkey-io.github.io/pull/1
 ---
-[valkey.io](https://valkey.io/) is the home of the Valkey project: its documentation, command reference, blog, and downloads. 
+[valkey.io](https://valkey.io/){:target="_blank" rel="noopener"} is the home of the Valkey project: its documentation, command reference, blog, and downloads. 
 
 Primarily, my contributions include adding search capabailities to the website. Eventually, the plan is to add 
 "cross-site" search that will allow indexing three additional resources under the Valkey umbrella.
