@@ -4,9 +4,9 @@ layout: default
 <main class="container">
     <article class="project-page">
         <header class="post-header">
-            <p class="back-link text-sm font-jetbrains-mono"><a href="{{ '/projects/' | relative_url }}">← Projects</a></p>
+            <p class="back-link text-sm font-jetbrains-mono"><a href="{{ '/work/' | relative_url }}">← Work</a></p>
             <h1 class="post-title text-secondary-colour">{{ page.title | escape }}</h1>
-            <p class="project-page-meta text-sm text-muted-colour">{{ page.type | escape }} · <span class="font-jetbrains-mono">{{ page.dates | escape }}</span></p>
+            <p class="project-page-meta text-sm text-muted-colour font-jetbrains-mono">{{ page.dates | escape }}</p>
             {%- if page.github or page.website %}
             <ul class="link-list text-uppercase font-jetbrains-mono project-page-links">
                 {%- if page.website %}
@@ -22,6 +22,52 @@ layout: default
         <div class="post-content">
             {{ content }}
         </div>
+
+        {%- if page.targets or page.contributions %}
+        <section class="contributions" aria-labelledby="contributions-title">
+            <h2 id="contributions-title" class="section-title">Contributions.</h2>
+            {%- comment %}
+            "targets" are the larger pull requests my changes merge into. Each is drawn as a branch:
+            the target sits at the top of a line, and each of its contributions is a dot on that line.
+            Pages without targets list "contributions" as plain rows.
+            {%- endcomment %}
+            {%- for target in page.targets %}
+            {%- include pr-label.html url=target.url %}
+            {%- assign target_label = pr_label %}
+            <div class="contribution-graph">
+                <div class="graph-item graph-target">
+                    <div class="graph-target-title">
+                        <a href="{{ target.url }}" target="_blank" rel="noopener">{{ target.title | escape }}</a>
+                        {%- if target.status %}
+                        <span class="tag">{{ target.status | escape }}</span>
+                        {%- endif %}
+                    </div>
+                    <p class="graph-target-meta font-jetbrains-mono text-xs text-muted-colour">{{ target_label }}{% if target.base %} → {{ target.base | escape }}{% endif %}{% if target.note %} · {{ target.note | escape }}{% endif %}</p>
+                    {%- unless target.contributions %}
+                    <p class="graph-target-empty text-sm text-muted-colour">No contributions yet.</p>
+                    {%- endunless %}
+                </div>
+                {%- if target.contributions %}
+                {%- if target.branch %}
+                <p class="graph-item graph-branch font-jetbrains-mono text-xs text-muted-colour">{{ target.branch | escape }}</p>
+                {%- endif %}
+                <ul class="contribution-list" aria-label="Changes merged into {{ target_label }}">
+                    {%- for contribution in target.contributions %}
+                    {%- include contribution-row.html contribution=contribution graph=true %}
+                    {%- endfor %}
+                </ul>
+                {%- endif %}
+            </div>
+            {%- endfor %}
+            {%- if page.contributions %}
+            <ul class="contribution-list">
+                {%- for contribution in page.contributions %}
+                {%- include contribution-row.html contribution=contribution %}
+                {%- endfor %}
+            </ul>
+            {%- endif %}
+        </section>
+        {%- endif %}
 
         {%- if page.tags %}
         <ul class="tags project-page-tags">

@@ -1,0 +1,23 @@
+---
+layout: default
+title: Work · Leo Wang
+description: Open source work and personal projects by Leo Wang.
+---
+<main class="container">
+    <div class="row sections">
+        <header class="col-12">
+            <h1 class="text-secondary-colour">Work.</h1>
+            <p class="intro">Currently, a lot of my work happens in open source, so you'll find my contributions here alongside the things I build on my own.</p>
+        </header>
+
+        <section class="col-12" aria-labelledby="open-source-title">
+            <h2 id="open-source-title" class="section-title">Open source.</h2>
+            {% include project-list.html open_source=true %}
+        </section>
+
+        <section class="col-12" aria-labelledby="personal-title">
+            <h2 id="personal-title" class="section-title">Personal projects.</h2>
+            {% include project-list.html %}
+        </section>
+    </div>
+</main>

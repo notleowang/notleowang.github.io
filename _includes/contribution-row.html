@@ -1,0 +1,8 @@
+<!-- One row of a contribution tracker. Pass graph=true when it sits on a branch graph. -->
+<li class="contribution{% if include.graph %} graph-item{% endif %}">
+    <span>{{ include.contribution.description | escape }}</span>
+    {%- if include.contribution.url %}
+    {%- include pr-label.html url=include.contribution.url %}
+    <a class="contribution-link font-jetbrains-mono text-xs" href="{{ include.contribution.url }}" target="_blank" rel="noopener" aria-label="Pull request {{ pr_label }}: {{ include.contribution.description | escape }}">{{ pr_label }}</a>
+    {%- endif %}
+</li>

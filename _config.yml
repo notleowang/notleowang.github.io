@@ -3,15 +3,15 @@ title: Leo Wang
 description: Leo Wang is a software engineer based in Vancouver, BC, specializing in backend development.
 url: https://notleowang.github.io
 
-# Blog posts go in _posts/YYYY-MM-DD-title.md and are listed on /writing/.
-permalink: /writing/:year/:month/:day/:title/
+# Blog posts go in _posts/YYYY-MM-DD-title.md and are listed on /thoughts/.
+permalink: /thoughts/:year/:month/:day/:title/
 
-# Projects: one Markdown file per project in _projects/, each with its own page at /projects/<file-name>/.
+# Projects: one Markdown file per project in _projects/, each with its own page at /work/<file-name>/.
 # They're also listed on Home, sorted by the "order" field.
 collections:
   projects:
     output: true
-    permalink: /projects/:name/
+    permalink: /work/:name/
 
 defaults:
   - scope:

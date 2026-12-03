@@ -119,7 +119,7 @@ $transition: all 0.2s ease-in;
     }
 }
 
-// Underlined text links (About paragraphs, Writing list, post bodies).
+// Underlined text links (About paragraphs, Thoughts list, post bodies).
 // Grey underline that's clearly visible in both themes, turning accent-coloured on hover.
 @mixin text-link {
     text-decoration: underline;
@@ -145,7 +145,7 @@ $transition: all 0.2s ease-in;
 }
 
 // Reserve scrollbar space on every page so the layout doesn't shift
-// between long pages (Home) and short ones (Writing).
+// between long pages (Home) and short ones (Thoughts).
 html {
     scrollbar-gutter: stable;
 }
@@ -342,14 +342,14 @@ hr {
     }
 }
 
-// Writing list and posts
+// Thoughts list and posts
 .post-list {
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-// Writing list: date then title, both left-aligned (like stephango.com/writing)
+// Thoughts list: date then title, both left-aligned (like stephango.com/writing)
 .post-item {
     display: flex;
     align-items: baseline;
@@ -454,6 +454,143 @@ $date-column: 9.5rem;        // fits "10/2026 – PRESENT" in the mono font
     margin-top: $space-1;
 }
 .entry > .tags { grid-area: tags; margin-top: $space-2; }
+
+// Contribution tracker on open source project pages: one line each, with the
+// pull request number on the right, between thin rules like the Work list
+.contributions {
+    margin-top: $space-16;
+}
+
+.contribution-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.contribution {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: $space-4;
+    padding: $space-2 0;
+    border-bottom: 1px solid $ui;
+    font-size: $fs-sm;           // 14px supporting text, like the Work list summaries
+    font-weight: $fw-regular;    // small text stays at regular so it doesn't wash out
+
+    &:first-child { padding-top: 0; }
+}
+
+.contribution-link {
+    flex-shrink: 0;
+    color: $tx-muted;
+    @include text-link;
+}
+
+// Branch graph: when a page has a "target" pull request, a vertical line runs from
+// the target (a large accent ring at the top) down through each contribution (a dot).
+// Every row draws its own slice of the line, so the rows can be any height.
+$graph-gutter: 1.75rem;      // column for the line and dots
+$graph-line: 2px;
+
+.contribution-graph {
+    --dot-y: 1.15rem;        // where a row's dot sits, measured from the row's top
+
+    .graph-item {
+        position: relative;
+        padding-left: $graph-gutter;
+
+        // This row's slice of the line
+        &::before {
+            content: "";
+            position: absolute;
+            left: calc(#{$graph-gutter} / 2 - #{$graph-line} / 2);
+            top: 0;
+            bottom: 0;
+            width: $graph-line;
+            background-color: $ui-strong;
+        }
+    }
+
+    // The line starts at the target's ring and ends at the last dot
+    .graph-target::before { top: var(--dot-y); }
+    .contribution-list .graph-item:last-child::before { bottom: auto; height: var(--dot-y); }
+
+    .contribution {
+        border-bottom: 0;
+        padding: $space-2 0 $space-2 $graph-gutter;
+
+        &:first-child { padding-top: $space-2; }
+
+        // Dot on the line
+        &::after {
+            content: "";
+            position: absolute;
+            left: calc(#{$graph-gutter} / 2);
+            top: var(--dot-y);
+            width: 0.5rem;
+            height: 0.5rem;
+            border-radius: 50%;
+            background-color: $tx-muted;
+            transform: translate(-50%, -50%);
+        }
+    }
+}
+
+.graph-target {
+    --dot-y: 0.85rem;
+    padding-bottom: $space-4;
+
+    // Ring for the pull request everything merges into
+    &::after {
+        content: "";
+        position: absolute;
+        left: calc(#{$graph-gutter} / 2);
+        top: var(--dot-y);
+        width: 0.875rem;
+        height: 0.875rem;
+        border: 2px solid $accent;
+        border-radius: 50%;
+        background-color: $bg;
+        transform: translate(-50%, -50%);
+    }
+}
+
+.graph-target-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $space-2;
+    font-weight: $fw-medium;
+
+    a { @include text-link; }
+}
+
+.graph-target-meta {
+    margin-top: $space-1;
+}
+
+.graph-target-empty {
+    margin-top: $space-2;
+    font-weight: $fw-regular;
+}
+
+// A target with no contributions yet has no line running down from it
+.graph-target:last-child::before {
+    display: none;
+}
+
+// Space between one target's branch and the next
+.contribution-graph + .contribution-graph {
+    margin-top: $space-8;
+}
+
+// Branch name, sitting on the line between the target and the contributions
+.graph-branch {
+    margin: 0;
+    padding-top: $space-1;
+    padding-bottom: $space-1;
+}
+
 
 // Tags
 .tags {

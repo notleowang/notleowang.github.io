@@ -398,6 +398,145 @@ hr {
   margin-top: 0.5rem;
 }
 
+.contributions {
+  margin-top: 4rem;
+}
+
+.contribution-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contribution {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--ui);
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+.contribution:first-child {
+  padding-top: 0;
+}
+
+.contribution-link {
+  flex-shrink: 0;
+  color: var(--tx-muted);
+  text-decoration: underline;
+  text-decoration-color: var(--tx-faint);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: all 0.2s ease-in;
+}
+.contribution-link:hover, .contribution-link:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.contribution-graph {
+  --dot-y: 1.15rem;
+}
+.contribution-graph .graph-item {
+  position: relative;
+  padding-left: 1.75rem;
+}
+.contribution-graph .graph-item::before {
+  content: "";
+  position: absolute;
+  left: calc(1.75rem / 2 - 2px / 2);
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--ui-strong);
+}
+.contribution-graph .graph-target::before {
+  top: var(--dot-y);
+}
+.contribution-graph .contribution-list .graph-item:last-child::before {
+  bottom: auto;
+  height: var(--dot-y);
+}
+.contribution-graph .contribution {
+  border-bottom: 0;
+  padding: 0.5rem 0 0.5rem 1.75rem;
+}
+.contribution-graph .contribution:first-child {
+  padding-top: 0.5rem;
+}
+.contribution-graph .contribution::after {
+  content: "";
+  position: absolute;
+  left: calc(1.75rem / 2);
+  top: var(--dot-y);
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background-color: var(--tx-muted);
+  transform: translate(-50%, -50%);
+}
+
+.graph-target {
+  --dot-y: 0.85rem;
+  padding-bottom: 1rem;
+}
+.graph-target::after {
+  content: "";
+  position: absolute;
+  left: calc(1.75rem / 2);
+  top: var(--dot-y);
+  width: 0.875rem;
+  height: 0.875rem;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  background-color: var(--bg);
+  transform: translate(-50%, -50%);
+}
+
+.graph-target-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+}
+.graph-target-title a {
+  text-decoration: underline;
+  text-decoration-color: var(--tx-faint);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: all 0.2s ease-in;
+}
+.graph-target-title a:hover, .graph-target-title a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.graph-target-meta {
+  margin-top: 0.25rem;
+}
+
+.graph-target-empty {
+  margin-top: 0.5rem;
+  font-weight: 400;
+}
+
+.graph-target:last-child::before {
+  display: none;
+}
+
+.contribution-graph + .contribution-graph {
+  margin-top: 2rem;
+}
+
+.graph-branch {
+  margin: 0;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
 .tags {
   display: flex;
   flex-wrap: wrap;

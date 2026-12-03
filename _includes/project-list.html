@@ -1,7 +1,11 @@
-<!-- Project list used on Home and /projects/. Generated from _projects/, sorted by "order". -->
+<!-- Project list used on /work/ and the CV. Generated from _projects/, sorted by "order".
+     Pass open_source=true to list open source work; without it, this lists personal projects. -->
+{%- assign projects = site.projects | sort: "order" %}
+{%- assign want_open_source = include.open_source | default: false %}
 <div class="project-index">
-    {%- assign projects = site.projects | sort: "order" %}
     {%- for project in projects %}
+    {%- assign is_open_source = project.open_source | default: false %}
+    {%- if is_open_source == want_open_source %}
     <div class="entry">
         <div class="entry-header">
             <p class="entry-date font-jetbrains-mono text-sm">{{ project.dates | escape }}</p>
@@ -9,5 +13,6 @@
             <p class="entry-meta text-muted-colour">{{ project.summary | escape }}</p>
         </div>
     </div>
+    {%- endif %}
     {%- endfor %}
 </div>

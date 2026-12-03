@@ -1,0 +1,10 @@
+{%- comment -%}
+Sets pr_label for a pull request URL: "#6" when it's in the same repo as the page's GitHub link,
+or "owner#6" (e.g. danielfrankcom#6) when it's somewhere else. Usage: include pr-label.html url=...
+{%- endcomment -%}
+{%- assign pr_url_parts = include.url | split: "/" -%}
+{%- assign pr_repo = pr_url_parts[3] | append: "/" | append: pr_url_parts[4] -%}
+{%- assign pr_project_parts = page.github | split: "/" -%}
+{%- assign pr_project_repo = pr_project_parts[3] | append: "/" | append: pr_project_parts[4] -%}
+{%- assign pr_label = "#" | append: pr_url_parts.last -%}
+{%- if pr_repo != pr_project_repo -%}{%- assign pr_label = pr_url_parts[3] | append: pr_label -%}{%- endif -%}
