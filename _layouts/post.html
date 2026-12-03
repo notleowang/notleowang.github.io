@@ -4,6 +4,7 @@ layout: default
 <main class="container">
     <article class="post">
         <header class="post-header">
+            <p class="back-link text-sm font-jetbrains-mono"><a href="{{ '/thoughts/' | relative_url }}">← Thoughts</a></p>
             <h1 class="post-title text-secondary-colour">{{ page.title | escape }}</h1>
             <time class="font-jetbrains-mono text-sm text-muted-colour" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
         </header>

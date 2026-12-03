@@ -54,6 +54,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Merged duplicate desktop/mobile markup into a single responsive layout.
 - Project and hobby toggles are now keyboard-accessible buttons.
 - Trimmed font weights loaded from Google Fonts.
+- Posts have a "← Thoughts" link back to the Thoughts list, like project pages link back to Work.
 
 ### Fixed
 - Pages no longer shift sideways when switching between long and short pages (reserved scrollbar space).
