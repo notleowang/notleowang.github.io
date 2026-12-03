@@ -55,7 +55,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Project and hobby toggles are now keyboard-accessible buttons.
 - Trimmed font weights loaded from Google Fonts.
 - Posts have a "← Thoughts" link back to the Thoughts list, like project pages link back to Work.
-- About's "Outside of work" section shows hobbies as photo tiles (two per row, one on phones) instead of expandable rows.
+- About's "Outside of work" section lists hobbies with a small square thumbnail beside each description, instead of expandable rows.
 - Links that open in a new tab show a small SVG arrow like stephango.com (announced to screen readers), consistent in body text and buttons; company names and project titles in lists are underlined like other text links.
 - New post: "Too many interests".
 

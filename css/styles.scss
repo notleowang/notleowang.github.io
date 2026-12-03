@@ -708,11 +708,11 @@ $graph-line: 2px;
     gap: $space-2;
 }
 
-// Outside of work: square photo tiles with a caption, two per row (one on phones)
+// Outside of work: one hobby per row, a small square thumbnail with the text beside it
 .hobby-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: $space-8 $space-6;
+    display: flex;
+    flex-direction: column;
+    gap: $space-8;
     list-style: none;
     margin: 0;
     padding: 0;
@@ -720,18 +720,25 @@ $graph-line: 2px;
 
 .hobby-tile {
     display: flex;
-    flex-direction: column;
-    row-gap: $space-2;
+    align-items: flex-start;
+    column-gap: $space-6;
 }
 
 .hobby-media {
     display: block;
-    width: 100%;
+    flex: 0 0 7rem;              // 112px thumbnail
+    width: 7rem;
     aspect-ratio: 1;
     height: auto;
     object-fit: cover;
     border-radius: 0.375rem;
-    margin-bottom: $space-2;
+}
+
+.hobby-body {
+    display: flex;
+    flex-direction: column;
+    row-gap: $space-2;
+    min-width: 0;
 }
 
 // Stand-in for hobbies without a photo yet
@@ -739,6 +746,8 @@ $graph-line: 2px;
     display: flex;
     align-items: center;
     justify-content: center;
+    padding: $space-2;
+    text-align: center;
     background-color: $ui;
     color: $tx-faint;
 }
@@ -867,8 +876,13 @@ $graph-line: 2px;
         font-size: $fs-base;
     }
 
-    .hobby-grid {
-        grid-template-columns: 1fr;
+    .hobby-tile {
+        column-gap: $space-4;
+    }
+
+    .hobby-media {
+        flex-basis: 5rem;        // 80px thumbnail on phones
+        width: 5rem;
     }
 }
 
