@@ -41,6 +41,8 @@ Not following any standard format. This is more for just keeping a personal reco
 - Writing list puts the date first, then the title in regular weight, both left-aligned; no divider lines.
 - Clearer underlines on text links (grey, turning accent-coloured on hover), shared by About, Writing, and posts.
 - Dates use an em dash: spaced in ranges (06/2023 — 09/2023), and unspaced after the start date for ongoing items (2024—) instead of PRESENT/MAINTAINING.
+- Home is now a minimal landing page with no title, just an intro and social links listed as "GitHub: @notleowang"; the resume-style content (Education, Experience, Projects, Stack, contact) and the name/role header moved to /cv/.
+- Navbar order: About, Work, Thoughts, CV.
 - Renamed Writing to Thoughts; the page and posts now live under /thoughts/.
 - Renamed Projects to Work (now at /work/, with project pages under /work/<name>/). It has two sections: Open source and Personal projects. Open source entries are project pages too (`open_source: true`), each describing the project with a contribution tracker (one line per change, linking to its pull request). When the changes feed larger pull requests, each one is drawn as a branch graph leading up to it (valkey.io shows #737 and #723).
 - Project pages show just the dates under the title; dropped the `type` field.

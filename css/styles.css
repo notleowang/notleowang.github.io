@@ -96,6 +96,68 @@ hr {
   margin-top: 1.5rem;
 }
 
+.social-list {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.5rem;
+  row-gap: 0.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.social-list li {
+  display: contents;
+}
+.social-list a {
+  justify-self: start;
+  text-decoration: underline;
+  text-decoration-color: var(--tx-faint);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: all 0.2s ease-in;
+}
+.social-list a:hover, .social-list a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+
+.social-label {
+  color: var(--tx-muted);
+}
+
+p + .social-list {
+  margin-top: 1.5rem;
+}
+
+.home-sections {
+  margin-top: 1.5rem;
+}
+
+.home-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.5rem;
+}
+.home-links a {
+  text-decoration: underline;
+  text-decoration-color: var(--tx-faint);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: all 0.2s ease-in;
+}
+.home-links a:hover, .home-links a:focus-visible {
+  color: var(--accent);
+  text-decoration-color: currentColor;
+}
+.home-links span {
+  margin-left: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 400;
+}
+
 .hero-links {
   margin-top: 1.5rem;
 }

@@ -204,6 +204,59 @@ hr {
     margin-top: $space-6;
 }
 
+// Home page social links: "Label: @handle", with labels in their own column so handles line up
+.social-list {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    column-gap: $space-2;
+    row-gap: $space-1;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+        display: contents;
+    }
+
+    a {
+        justify-self: start;
+        @include text-link;
+    }
+}
+
+.social-label {
+    color: $tx-muted;
+}
+
+// A lead-in line above the list ("Socials:") gets the same gap as the intro above the section links
+p + .social-list {
+    margin-top: $space-6;
+}
+
+// Home page: one line per section, name linked and a short muted description
+.home-sections {
+    margin-top: $space-6;      // sits under the intro
+}
+
+.home-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    row-gap: $space-2;
+
+    a {
+        @include text-link;
+    }
+
+    span {
+        margin-left: $space-2;
+        font-size: $fs-sm;
+        font-weight: $fw-regular;
+    }
+}
+
 // Social buttons sit in the header with the same gap as the name-to-intro gap
 .hero-links {
     margin-top: $space-6;
