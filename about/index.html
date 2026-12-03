@@ -7,7 +7,7 @@ description: About Leo Wang, including hobbies outside of work.
     <div class="row sections">
         <header class="col-12">
             <h1 class="text-secondary-colour">About.</h1>
-            <p class="intro">Hi, I'm Leo :)</p>
+            <p class="intro">Thanks for wanting to know more about me, I tried to keep it concise...</p>
         </header>
 
         <section class="col-12" aria-labelledby="motivation-title">
@@ -30,73 +30,45 @@ description: About Leo Wang, including hobbies outside of work.
 
         <section class="col-12" aria-labelledby="hobbies-title">
             <h2 id="hobbies-title" class="section-title">Outside of work.</h2>
-            <div class="hobby-list">
-                <div>
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h3 class="entry-title">Ultimate Frisbee</h3>
-                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseUltimate" aria-expanded="false" aria-controls="collapseUltimate"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                    </div>
-                    <div class="collapse" id="collapseUltimate">
-                        <div class="hobby-body">
-                            <p>I started playing ultimate frisbee in my senior years of high school. I then played competitively on an adult men national team. Nowadays, I mostly play recreationally with a wonderful group of friends.<p>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h3 class="entry-title">Espresso</h3>
-                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseEspresso" aria-expanded="false" aria-controls="collapseEspresso"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                    </div>
-                    <div class="collapse" id="collapseEspresso">
-                        <div class="hobby-body">
-                            <p>I enjoy the chemistry and art of espresso. I'm a home barista and have hosted exclusive pop-ups. Let me know if you want recommendations for places to grab a coffee.</p>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h3 class="entry-title">Content Creation</h3>
-                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseContent" aria-expanded="false" aria-controls="collapseContent"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                    </div>
-                    <div class="collapse" id="collapseContent">
-                        <div class="hobby-body">
-                            <p>When I have extra time, I create content on YouTube and Twitch. I like to stream and upload my gaming videos.</p>
-                            <ul class="link-list text-uppercase text-sm font-jetbrains-mono">
-                                <li><a class="twitch-button button-outline" href="https://www.twitch.tv/notleowang" target="_blank" rel="noopener">Twitch</a></li>
-                                <li><a class="youtube-button button-outline" href="https://www.youtube.com/channel/UCRfvwifW3TthUnQwS53ruWQ" target="_blank" rel="noopener">YouTube</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h3 class="entry-title">Photography</h3>
-                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePhotography" aria-expanded="false" aria-controls="collapsePhotography"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                    </div>
-                    <div class="collapse" id="collapsePhotography">
-                        <div class="hobby-body">
-                            <p>I like to take photos when I travel, particularly street photography and portraits. I share my photos and the thought process behind certain compositions on Instagram.</p>
-                            <ul class="link-list text-uppercase text-sm font-jetbrains-mono">
-                                <li><a class="instagram-button button-outline" href="https://www.instagram.com/leo_dcim" target="_blank" rel="noopener">Instagram</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <div class="d-flex justify-content-between align-items-center">
-                        <h3 class="entry-title">Anime</h3>
-                        <button class="expand-button button-outline" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAnime" aria-expanded="false" aria-controls="collapseAnime"><span class="when-closed">Expand</span><span class="when-open">Close</span></button>
-                    </div>
-                    <div class="collapse" id="collapseAnime">
-                        <div class="hobby-body">
-                            <p>A lot of my free time is spent watching Japanese animation. My childhood was built heavily on anime, and today I still watch it and track, score, and review what I watch. My full watch history is on AniList for those interested.</p>
-                            <ul class="link-list text-uppercase text-sm font-jetbrains-mono">
-                                <li><a class="anilist-button button-outline" href="https://anilist.co/user/notleowang/" target="_blank" rel="noopener">AniList</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <!-- Each tile is a square image with a caption. To add a photo, swap the placeholder div for
+                 <img class="hobby-media" src="..." alt="..." loading="lazy">. Images live in images/hobbies/. -->
+            <ul class="hobby-grid">
+                <li class="hobby-tile">
+                    <div class="hobby-media hobby-placeholder" aria-hidden="true"><img class="icon" src="{{ site.baseurl }}/images/disc.svg" alt="" width="40" height="40"></div>
+                    <h3 class="entry-title">Ultimate Frisbee</h3>
+                    <p class="hobby-text">I started playing ultimate frisbee in my senior years of high school. I then played competitively on an adult men national team. Nowadays, I mostly play recreationally with a wonderful group of friends.</p>
+                </li>
+                <li class="hobby-tile">
+                    <img class="hobby-media" src="{{ site.baseurl }}/images/leo_drinks_coffee.png" alt="Leo + Coffee pop-up logo" width="651" height="651" loading="lazy">
+                    <h3 class="entry-title">Espresso</h3>
+                    <p class="hobby-text">I enjoy the chemistry and art of espresso. I'm a home barista and have hosted exclusive pop-ups. Let me know if you want recommendations for places to grab a coffee.</p>
+                </li>
+                <li class="hobby-tile">
+                    <div class="hobby-media hobby-placeholder" aria-hidden="true"><img class="icon" src="{{ site.baseurl }}/images/video.svg" alt="" width="40" height="40"></div>
+                    <h3 class="entry-title">Content Creation</h3>
+                    <p class="hobby-text">When I have extra time, I create content on YouTube and Twitch. I like to stream and upload my gaming videos.</p>
+                    <ul class="link-list">
+                        <li><a class="twitch-button button-outline" href="https://www.twitch.tv/notleowang" target="_blank" rel="noopener">Twitch</a></li>
+                        <li><a class="youtube-button button-outline" href="https://www.youtube.com/channel/UCRfvwifW3TthUnQwS53ruWQ" target="_blank" rel="noopener">YouTube</a></li>
+                    </ul>
+                </li>
+                <li class="hobby-tile">
+                    <img class="hobby-media" src="{{ site.baseurl }}/images/hobbies/photography.jpg" alt="People walking up the stone steps of a shrine, framed by trees and a red torii gate" width="800" height="800" loading="lazy">
+                    <h3 class="entry-title">Photography</h3>
+                    <p class="hobby-text">I like to take photos when I travel, particularly street photography and portraits. I share my photos and the thought process behind certain compositions on Instagram.</p>
+                    <ul class="link-list">
+                        <li><a class="instagram-button button-outline" href="https://www.instagram.com/leo_dcim" target="_blank" rel="noopener">Instagram</a></li>
+                    </ul>
+                </li>
+                <li class="hobby-tile">
+                    <div class="hobby-media hobby-placeholder" aria-hidden="true"><span class="font-jetbrains-mono text-xs text-uppercase">Photo coming soon</span></div>
+                    <h3 class="entry-title">Anime</h3>
+                    <p class="hobby-text">A lot of my free time is spent watching Japanese animation. My childhood was built heavily on anime, and today I still watch it and track, score, and review what I watch. My full watch history is on AniList for those interested.</p>
+                    <ul class="link-list">
+                        <li><a class="anilist-button button-outline" href="https://anilist.co/user/notleowang/" target="_blank" rel="noopener">AniList</a></li>
+                    </ul>
+                </li>
+            </ul>
         </section>
     </div>
 </main>

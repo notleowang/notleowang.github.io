@@ -55,6 +55,7 @@ Not following any standard format. This is more for just keeping a personal reco
 - Project and hobby toggles are now keyboard-accessible buttons.
 - Trimmed font weights loaded from Google Fonts.
 - Posts have a "← Thoughts" link back to the Thoughts list, like project pages link back to Work.
+- About's "Outside of work" section shows hobbies as photo tiles (two per row, one on phones) instead of expandable rows.
 
 ### Fixed
 - Pages no longer shift sideways when switching between long and short pages (reserved scrollbar space).

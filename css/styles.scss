@@ -306,7 +306,7 @@ p + .social-list {
     padding: 0;
 }
 
-// Outlined buttons (header links, hobby links, expand toggles)
+// Outlined buttons (header links, hobby links)
 .button-outline {
     display: inline-flex;
     align-items: center;
@@ -315,7 +315,7 @@ p + .social-list {
     border-radius: 0.375rem;
     background-color: transparent;
     font-family: "JetBrains Mono", monospace;
-    font-size: $fs-xs;           // 12px, same size as the Expand toggles
+    font-size: $fs-xs;           // 12px label size
     font-weight: $fw-regular;
     line-height: 1;
     text-transform: uppercase;
@@ -678,20 +678,46 @@ $graph-line: 2px;
     gap: $space-2;
 }
 
-.hobby-list {
-    display: flex;
-    flex-direction: column;
-    row-gap: $space-4;
+// Outside of work: square photo tiles with a caption, two per row (one on phones)
+.hobby-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $space-8 $space-6;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
-.hobby-body {
+.hobby-tile {
     display: flex;
     flex-direction: column;
     row-gap: $space-2;
-    padding-top: $space-2;
 }
 
-// Projects: a compact index on Home (reuses the two-column entry layout),
+.hobby-media {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1;
+    height: auto;
+    object-fit: cover;
+    border-radius: 0.375rem;
+    margin-bottom: $space-2;
+}
+
+// Stand-in for hobbies without a photo yet
+.hobby-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: $ui;
+    color: $tx-faint;
+}
+
+.hobby-text {
+    margin: 0;
+}
+
+// Projects: a compact index on Work and the CV (reuses the two-column entry layout),
 // each name linking to its own page built from _projects/
 // Each project sits between thin rules, like stephango.com/projects
 .project-index .entry {
@@ -735,23 +761,6 @@ $graph-line: 2px;
 .icon {
     display: block;
     filter: var(--icon-filter);
-}
-
-// Hobby expand toggles
-.expand-button {
-    color: $tx-faint;
-    cursor: pointer;
-    font-size: $fs-xs;
-    @include hover-colour($accent);
-
-    .when-open { display: none; }
-
-    &[aria-expanded="true"] {
-        color: $accent;
-        border-color: currentColor;
-        .when-open { display: inline; }
-        .when-closed { display: none; }
-    }
 }
 
 .stack-list {
@@ -827,10 +836,14 @@ $graph-line: 2px;
     .contact-email {
         font-size: $fs-base;
     }
+
+    .hobby-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    *, .collapsing {
+    * {
         transition: none !important;
     }
 }

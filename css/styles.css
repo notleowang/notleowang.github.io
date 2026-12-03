@@ -630,17 +630,41 @@ p + .social-list {
   gap: 0.5rem;
 }
 
-.hobby-list {
-  display: flex;
-  flex-direction: column;
-  row-gap: 1rem;
+.hobby-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-.hobby-body {
+.hobby-tile {
   display: flex;
   flex-direction: column;
   row-gap: 0.5rem;
-  padding-top: 0.5rem;
+}
+
+.hobby-media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0.375rem;
+  margin-bottom: 0.5rem;
+}
+
+.hobby-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--ui);
+  color: var(--tx-faint);
+}
+
+.hobby-text {
+  margin: 0;
 }
 
 .project-index .entry {
@@ -689,29 +713,6 @@ p + .social-list {
 .icon {
   display: block;
   filter: var(--icon-filter);
-}
-
-.expand-button {
-  color: var(--tx-faint);
-  cursor: pointer;
-  font-size: 0.75rem;
-  transition: all 0.2s ease-in;
-}
-.expand-button:hover, .expand-button:focus-visible {
-  color: var(--accent);
-}
-.expand-button .when-open {
-  display: none;
-}
-.expand-button[aria-expanded=true] {
-  color: var(--accent);
-  border-color: currentColor;
-}
-.expand-button[aria-expanded=true] .when-open {
-  display: inline;
-}
-.expand-button[aria-expanded=true] .when-closed {
-  display: none;
 }
 
 .stack-list {
@@ -782,9 +783,12 @@ p + .social-list {
   .contact-email {
     font-size: 1.125rem;
   }
+  .hobby-grid {
+    grid-template-columns: 1fr;
+  }
 }
 @media (prefers-reduced-motion: reduce) {
-  *, .collapsing {
+  * {
     transition: none !important;
   }
 }
